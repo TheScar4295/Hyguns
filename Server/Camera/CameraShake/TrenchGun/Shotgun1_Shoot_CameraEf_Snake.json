@@ -13,7 +13,7 @@
       "Pitch": [
         {
           "Frequency": 0.5,
-          "Amplitude": 1,
+          "Amplitude": 0.3,
           "Type": "Perlin_Hermite",
           "Seed": 0,
           "Clamp": {

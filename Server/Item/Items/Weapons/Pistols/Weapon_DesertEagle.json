@@ -1,0 +1,260 @@
+{
+  "Icon": "Icons/ItemsGenerated/Icon_Weapon/Icon_HandGun/Icon_DesertEagle.png",
+  "Model": "Items/Weapons/DesertEagle/DesertEagle.blockymodel",
+  "Texture": "Items/Weapons/DesertEagle/DesertEagle.png",
+  "TranslationProperties": {
+    "Name": "server.items.DesertEagle.name",
+    "Description": "server.items.DesertEagle.description"
+  },
+  "Categories": [
+    "HyGuns.Guns"
+  ],
+  "PlayerAnimationsId": "DesertEagle_Animations",
+  "MaxStack": 1,
+  "Scale": 1.4,
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      315,
+      71,
+      0
+    ],
+    "Translation": [
+      14,
+      -12
+    ]
+  },
+  "Quality": "Rare",
+  "Utility": {
+    "Compatible": true
+  },
+  "Interactions": {
+    "Primary": "Root_Hyguns_DesertEagle_Shoot",
+    "Secondary": "Root_Hyguns_DesertEagle_Pistol_Aim",
+    "Ability1": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CheckZoom",
+          "Zoomed": true,
+          "True": {
+            "Type": "Scope_Zoom_Out",
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_Out",
+              "LocalSoundEventId": "Scope_Zoom_Out"
+            }
+          }
+        }
+      ]
+    },
+    "Ability2": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CheckZoom",
+          "Zoomed": true,
+          "True": {
+            "Type": "Scope_Zoom_In",
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_In",
+              "LocalSoundEventId": "Scope_Zoom_In"
+            }
+          },
+          "False": {
+            "Type": "Hyguns_OpenAttachments",
+            "Effects": {
+              "ItemPlayerAnimationsId": "Default",
+              "ItemAnimationId": "Interact"
+            }
+          }
+        }
+      ]
+    },
+    "Ability3": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Charging",
+          "DisplayProgress": false,
+          "AllowIndefiniteHold": false,
+          "Next": {
+            "0": {
+              "Type": "Hyguns_Reload",
+              "RunTime": 2.13333,
+              "Effects": {
+                "ItemAnimationId": "Reload",
+                "ItemPlayerAnimationsId": "DesertEagle",
+                "ClearAnimationOnFinish": false,
+                "LocalSoundEventId": "DesertEagle_Reload",
+                "WorldSoundEventId": "DesertEagle_Reload"
+              }
+            },
+            "0.25": {
+              "Type": "OpenCustomUI",
+              "Page": {
+                "Id": "AmmoSelection"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "SwapTo": {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Effects": {
+            "WorldSoundEventId": "DesertEagle_Equip",
+            "LocalSoundEventId": "DesertEagle_Equip"
+          }
+        }
+      ]
+    }
+  },
+  "MaxDurability": 140,
+  "DurabilityLossOnHit": 1,
+  "Tags": {
+    "Type": [
+      "Weapon"
+    ],
+    "Family": [
+      "Pistol"
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "Quantity": 6,
+        "ItemId": "Ingredient_Bar_Steel"
+      },
+      {
+        "Quantity": 4,
+        "ItemId": "Ingredient_Bar_Bronze"
+      },
+      {
+        "Quantity": 2,
+        "ItemId": "Ingredient_Bar_HardenedSteel"
+      },
+      {
+        "Quantity": 2,
+        "ItemId": "Ingredient_Powder_Boom"
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Weapon_DesertEagle"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Categories": [
+          "Pistols"
+        ],
+        "Id": "Bench_Gunsmith",
+        "RequiredTierLevel": 2
+      }
+    ]
+  },
+  "WeaponCustomHUD": {
+    "Enabled": true,
+    "Preset": "HyGunsWeapon"
+  },
+  "HyGuns": {
+    "WeaponSettings": {
+      "WeaponIcon": "Weapons/Deagle.png",
+      "Ammo": {
+        "Family": "Bullet",
+        "WeaponClass": [
+          "Pistol"
+        ],
+        "Capacity": 7,
+        "Reload": {
+          "Time": 2.13333,
+          "Amount": 7
+        }
+      },
+      "Projectiles": {
+        "ConfigId": "Hyguns_Projectile_Config_Bullet",
+        "Spread": 0,
+        "Count": 1,
+        "Damage": 25
+      },
+      "AttachmentsDefinition": {
+        "WeaponSchema": {
+          "Image": "AttachmentsUI/WeaponSchema/DesertEagle.png",
+          "Size": [
+            780,
+            400
+          ],
+          "AnimationDuration": 0.5,
+          "AnimationTiming": "EaseInOut"
+        },
+        "Slots": {
+          "Scope": {
+            "Count": 1,
+            "Visual": true,
+            "Index": 0,
+            "StartPosition": [
+              365,
+              105
+            ],
+            "SlotPoint": "Right",
+            "Position": [
+              160,
+              0
+            ]
+          },
+          "Suppressor": {
+            "Count": 1,
+            "Visual": true,
+            "Index": 1,
+            "StartPosition": [
+              260,
+              130
+            ],
+            "SlotPoint": "Right",
+            "Position": [
+              95,
+              185
+            ]
+          },
+          "Magazine": {
+            "Count": 1,
+            "StartPosition": [
+              500,
+              310
+            ],
+            "SlotPoint": "Right",
+            "Position": [
+              345,
+              300
+            ]
+          },
+          "*": {
+            "Count": 2
+          }
+        }
+      }
+    }
+  },
+  "State": {
+    "Scope": {
+      "Quality": "Rare",
+      "Categories": [],
+      "Model": "Items/Weapons/DesertEagle/DesertEagle_Scope.blockymodel"
+    },
+    "Suppressor": {
+      "Quality": "Rare",
+      "Categories": [],
+      "Model": "Items/Weapons/DesertEagle/DesertEagle_Suppressor.blockymodel"
+    },
+    "Scope_Suppressor": {
+      "Quality": "Rare",
+      "Categories": [],
+      "Model": "Items/Weapons/DesertEagle/DesertEagle_Scope_Suppressor.blockymodel"
+    }
+  },
+  "UsePlayerAnimations": true
+}

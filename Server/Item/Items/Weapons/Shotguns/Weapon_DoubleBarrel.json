@@ -1,0 +1,286 @@
+{
+  "Icon": "Icons/ItemsGenerated/Icon_Weapon/Icon_Rifles/Icon_DoubleBarrel.png",
+  "Model": "Items/Weapons/DoubleBarrel/DoubleBarrel.blockymodel",
+  "Texture": "Items/Weapons/DoubleBarrel/DoubleBarrel.png",
+  "TranslationProperties": {
+    "Name": "server.items.DoubleBarrel.name",
+    "Description": "server.items.DoubleBarrel.description"
+  },
+  "Categories": [
+    "HyGuns.Guns"
+  ],
+  "MaxStack": 1,
+  "Scale": 1.5,
+  "PlayerAnimationsId": "Rifle",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      315,
+      71,
+      0
+    ],
+    "Translation": [
+      14,
+      -12
+    ]
+  },
+  "Reticle": "DefaultMelee",
+  "Quality": "Rare",
+  "Interactions": {
+    "Primary": {
+      "Cooldown": {
+        "Cooldown": 1
+      },
+      "RequireNewClick": false,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CanShoot",
+          "Next": {
+            "Type": "Hyguns_Shoot",
+            "Failed": "Gun_Shoot_Fail",
+            "Next": {
+              "Type": "Hyguns_PlayWeaponFireSound",
+              "WorldSoundEventId": "DoubleBarrel_Fire",
+              "LocalSoundEventId": "DoubleBarrel_Fire"
+            },
+            "Effects": {
+              "ItemAnimationId": "Shoot",
+              "FirstPersonParticles": [
+                {
+                  "SystemId": "RifleShooting",
+                  "PositionOffset": {
+                    "X": -0.1,
+                    "Z": 2,
+                    "Y": -0.125
+                  },
+                  "RotationOffset": {
+                    "Yaw": 0,
+                    "Pitch": 90
+                  }
+                }
+              ],
+              "Particles": [
+                {
+                  "SystemId": "RifleShooting",
+                  "RotationOffset": {
+                    "Pitch": 90
+                  },
+                  "PositionOffset": {
+                    "X": -0.1,
+                    "Z": 1,
+                    "Y": -0.125
+                  }
+                }
+              ],
+              "CameraEffect": "Handgun_Shoot"
+            }
+          }
+        }
+      ]
+    },
+    "Secondary": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_AttachmentsInstalled",
+          "AttachmentsTypes": [
+            "Scope"
+          ],
+          "RequireAll": false,
+          "Next": {
+            "Type": "Scope_Zoom",
+            "OverlayTexturePath": "Scope/Scope_2.png",
+            "Steps": [
+              2.0,
+              4.0,
+              8.0
+            ],
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_In",
+              "LocalSoundEventId": "Scope_Zoom_In"
+            }
+          }
+        }
+      ]
+    },
+    "Ability1": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CheckZoom",
+          "Zoomed": true,
+          "True": {
+            "Type": "Scope_Zoom_Out",
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_Out",
+              "LocalSoundEventId": "Scope_Zoom_Out"
+            }
+          },
+          "False": {
+            "Type": "Simple"
+          }
+        }
+      ]
+    },
+    "Ability2": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CheckZoom",
+          "Zoomed": true,
+          "True": {
+            "Type": "Scope_Zoom_In",
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_In",
+              "LocalSoundEventId": "Scope_Zoom_In"
+            }
+          },
+          "False": {
+            "Type": "Hyguns_OpenAttachments",
+            "Effects": {
+              "ItemPlayerAnimationsId": "Default",
+              "ItemAnimationId": "Interact"
+            }
+          }
+        }
+      ]
+    },
+    "Ability3": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Charging",
+          "DisplayProgress": false,
+          "AllowIndefiniteHold": false,
+          "Next": {
+            "0": {
+              "Type": "Hyguns_Reload",
+              "Effects": {
+                "ItemAnimationId": "Interact",
+                "LocalSoundEventId": "DoubleBarrel_Reload",
+                "WorldSoundEventId": "DoubleBarrel_Reload"
+              }
+            },
+            "0.25": {
+              "Type": "OpenCustomUI",
+              "Page": {
+                "Id": "AmmoSelection"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "SwapTo": {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Effects": {
+            "WorldSoundEventId": "DoubleBarrel_Equip",
+            "LocalSoundEventId": "DoubleBarrel_Equip"
+          }
+        }
+      ]
+    }
+  },
+  "MaxDurability": 80,
+  "DurabilityLossOnHit": 1.0,
+  "Tags": {
+    "Type": [
+      "Weapon"
+    ],
+    "Family": [
+      "Shotgun"
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "Quantity": 6,
+        "ItemId": "Ingredient_Bar_Steel"
+      },
+      {
+        "Quantity": 2,
+        "ItemId": "Ingredient_Bar_HardenedSteel"
+      },
+      {
+        "Quantity": 3,
+        "ItemId": "Ingredient_Powder_Boom"
+      },
+      {
+        "Quantity": 5,
+        "ResourceTypeId": "Wood_Trunk"
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Weapon_DoubleBarrel"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Categories": [
+          "Shotguns"
+        ],
+        "Id": "Bench_Gunsmith",
+        "RequiredTierLevel": 2
+      }
+    ]
+  },
+  "WeaponCustomHUD": {
+    "Enabled": true,
+    "Preset": "HyGunsWeapon"
+  },
+  "HyGuns": {
+    "WeaponSettings": {
+      "WeaponIcon": "Weapons/DoubleBarrel.png",
+      "Ammo": {
+        "Family": "Shell",
+        "WeaponClass": [
+          "Shotgun"
+        ],
+        "Capacity": 2,
+        "Reload": {
+          "Time": 1.2,
+          "Amount": 2
+        }
+      },
+      "Projectiles": {
+        "ConfigId": "Hyguns_Projectile_Config_Bullet",
+        "Spread": 0.12,
+        "Count": 20,
+        "Damage": 3
+      },
+      "AttachmentsDefinition": {
+        "WeaponSchema": {
+          "Image": "AttachmentsUI/WeaponSchema/DoubleBarrel.png",
+          "Size": [
+            780,
+            400
+          ],
+          "AnimationDuration": 0.5,
+          "AnimationTiming": "EaseInOut"
+        },
+        "Slots": {
+          "Magazine": {
+            "Count": 1,
+            "StartPosition": [
+              500,
+              190
+            ],
+            "SlotPoint": "Top",
+            "Position": [
+              400,
+              265
+            ]
+          },
+          "*": {
+            "Count": 4
+          }
+        }
+      }
+    }
+  }
+}

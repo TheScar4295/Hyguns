@@ -14,7 +14,7 @@
   },
   "Config": {
     "DamageEntities": true,
-    "EntityDamage": 50,
+    "EntityDamage": 700,
     "EntityDamageRadius": 7,
     "EntityDamageFalloff": 0.6
   }
