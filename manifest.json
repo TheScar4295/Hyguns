@@ -1,7 +1,7 @@
 {
   "Group": "TheScar",
   "Name": "HyGuns",
-  "Version": "7.1.0",
+  "Version": "8.0.0",
   "Description": "Hyguns is a Hytale weaponry mod featuring detailed firearms, fantasy weapons, and melee weapons. Hyguns aims to be the go-to mod for any weaponry, from any time period, to fit any vision.",
   "Authors": [
     {
@@ -48,7 +48,7 @@
   "Website": "https://www.curseforge.com/hytale/mods/hyguns",
   "ServerVersion": ">=0.8.0-pre.8 <0.9.0",
   "Dependencies": {
-    "thescar:HygunsPlugin": ">=7.0.0"
+    "thescar:HygunsPlugin": ">=8.0.0"
   },
   "OptionalDependencies": {},
   "LoadBefore": {},

@@ -1,0 +1,29 @@
+# Hyguns 8.0.0 Changelog
+
+## Overview
+
+Version `8.0.0` updates the HyGuns content pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`. Weapons, items and NPCs are unchanged. The only content change is that Tin, Lead and Titanium ore generation moved to Update 8's new WorldGen asset format.
+
+## Changed
+
+### Ore Generation
+
+Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. Its cave generator now loads cave types, cave nodes and block masks as assets, and each cave type adds itself to the zones' cave configurations. The Tin, Lead and Titanium ore files were converted to that format, under `Server/WorldGen/CaveTypes`, `CaveNodes` and `BlockMasks` (each in `HyGuns/Ores`). No vanilla file is overridden.
+
+- Same zones as before: Tin in Zones 0 (oceans) to 3, Lead in Zones 1 to 3, Titanium in Zones 1, 3 and 4.
+- Every number is unchanged: density, vein sizes, heights and the rocks each ore may replace.
+- In Update 7 nothing seems to have loaded these files. Each zone listed its ores in its own cave list, which the pack never changed, and the 0.7.5 and 0.7.7 servers have no reader for `WorldGenOverlays`. So new worlds may show these ores for the first time.
+- Ore appears only in newly generated chunks. Chunks that already exist are not changed.
+
+## Compatibility Notes
+
+- Requires Hytale Server `>=0.8.0-pre.8 <0.9.0`. This version does not run on `0.7.x`; keep `7.1.0` for Update 7 servers.
+- Requires HyGuns Plugin `>=8.0.0`.
+- HyGuns Plugin also requires the separate WeaponCustomHUD plugin (`>=1.3.0`).
+
+## Short Version
+
+- Updated the pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`.
+- Moved Tin, Lead and Titanium ore generation to Update 8's WorldGen assets, with the same zones and numbers.
+
+[Full changelog](FULL_CHANGELOG_URL)
