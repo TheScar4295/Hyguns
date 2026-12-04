@@ -1,0 +1,31 @@
+{
+  "$Comment": "HyGuns titanium ore in Zone 3, moved from the Update 7 file Server/World/Default/Ores/Zone3/TitaniumPlacement.json to Update 8's WorldGen format. Every number is unchanged.",
+  "Name": "Titanium",
+  "SeedName": "Titanium",
+  "Entry": "Zone3_TitaniumPlacement",
+  "EntryPoints": {
+    "$Comment": "Horizontal Density",
+    "Seed": "Caves-Ore-Titanium",
+    "Scale": 0.0125,
+    "Density": [0, 1],
+    "Jitter": 0.5
+  },
+  "Pitch": 0,
+  "HeightRadiusFactor": {
+    "Type": "Basic",
+    "Positions": [150, 160],
+    "Values": [0, 1]
+  },
+  "BlockMask": "Zone3_TitaniumMask",
+  "CaveConfigs": [
+    { "CaveConfig": "Zone3_Shallow_Ocean_Tier1" },
+    { "CaveConfig": "Zone3_Shallow_Ocean_Tier2" },
+    { "CaveConfig": "Zone3_Shallow_Ocean_Tier3" },
+    { "CaveConfig": "Zone3_Shore_Tier1" },
+    { "CaveConfig": "Zone3_Shore_Tier2" },
+    { "CaveConfig": "Zone3_Shore_Tier3" },
+    { "CaveConfig": "Zone3_Tier1" },
+    { "CaveConfig": "Zone3_Tier2" },
+    { "CaveConfig": "Zone3_Tier3" }
+  ]
+}

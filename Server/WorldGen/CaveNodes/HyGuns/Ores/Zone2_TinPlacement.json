@@ -1,0 +1,101 @@
+{
+  "$Comment": "Length = Column Height",
+  "Type": "EMPTY_LINE",
+  "Children": [
+    {
+      "SeedIndex": 0,
+      "Node": [
+        {
+          "Type": "EMPTY_LINE",
+          "Children": [
+            {
+              "SeedIndex": 0,
+              "Node": [
+                {
+                  "Type": "PIPE",
+                  "Children": [],
+                  "Length": [2.5, 3.5],
+                  "Radius": [1.5, 1.5],
+                  "Filling": "Rock_Stone"
+                }
+              ],
+              "Weights": [100]
+            },
+            {
+              "SeedIndex": 1,
+              "Node": [
+                {
+                  "Type": "EMPTY_LINE",
+                  "Length": [0, 0],
+                  "Children": [
+                    {
+                      "SeedIndex": 0,
+                      "Node": [
+                        {
+                          "Type": "PIPE",
+                          "Children": [],
+                          "Length": [1.5, 2.5],
+                          "Radius": [0.5, 0.5],
+                          "Filling": "Ore_Tin_Stone"
+                        }
+                      ],
+                      "Weights": [100]
+                    }
+                  ]
+                }
+              ],
+              "Weights": [100]
+            }
+          ]
+        },
+        {
+          "Type": "EMPTY_LINE",
+          "Children": [
+            {
+              "SeedIndex": 0,
+              "Node": [
+                {
+                  "Type": "PIPE",
+                  "Children": [],
+                  "Length": [6, 8],
+                  "Radius": [1.5, 1.5],
+                  "Filling": "Rock_Stone"
+                }
+              ],
+              "Weights": [100]
+            },
+            {
+              "SeedIndex": 1,
+              "Node": [
+                {
+                  "Type": "EMPTY_LINE",
+                  "Length": [0, 0],
+                  "Children": [
+                    {
+                      "SeedIndex": 0,
+                      "Node": [
+                        {
+                          "Type": "PIPE",
+                          "Children": [],
+                          "Length": [4, 6],
+                          "Radius": [1, 1.25],
+                          "Filling": "Ore_Tin_Stone"
+                        }
+                      ],
+                      "Weights": [100]
+                    }
+                  ]
+                }
+              ],
+              "Weights": [100]
+            }
+          ]
+        }
+      ],
+      "Weights": [99, 1, 0.1],
+      "PitchSet": [0, 180],
+      "YawSet": [0, 360]
+    }
+  ],
+  "Length": [55, 118]
+}

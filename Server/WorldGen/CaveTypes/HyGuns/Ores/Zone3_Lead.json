@@ -1,0 +1,32 @@
+{
+  "$Comment": "HyGuns lead ore in Zone 3, moved from the Update 7 file Server/World/Default/Ores/Zone3/LeadPlacement.json to Update 8's WorldGen format. Every number is unchanged.",
+  "Name": "Lead",
+  "SeedName": "Lead",
+  "Entry": "Zone3_LeadPlacement",
+  "EntryPoints": {
+    "$Comment": "Horizontal Density",
+    "Seed": "Caves-Ore-Lead",
+    "Scale": 0.1,
+    "Density": [0, 1],
+    "Jitter": 0.5
+  },
+  "Pitch": 0,
+  "HeightRadiusFactor": {
+    "Type": "Basic",
+    "Positions": [0, 255],
+    "Values": [1, 1]
+  },
+  "BlockMask": "Zone3_LeadMask",
+  "FixedEntryHeight": 0,
+  "CaveConfigs": [
+    { "CaveConfig": "Zone3_Shallow_Ocean_Tier1" },
+    { "CaveConfig": "Zone3_Shallow_Ocean_Tier2" },
+    { "CaveConfig": "Zone3_Shallow_Ocean_Tier3" },
+    { "CaveConfig": "Zone3_Shore_Tier1" },
+    { "CaveConfig": "Zone3_Shore_Tier2" },
+    { "CaveConfig": "Zone3_Shore_Tier3" },
+    { "CaveConfig": "Zone3_Tier1" },
+    { "CaveConfig": "Zone3_Tier2" },
+    { "CaveConfig": "Zone3_Tier3" }
+  ]
+}
