@@ -46,7 +46,7 @@
     }
   ],
   "Website": "https://www.curseforge.com/hytale/mods/hyguns",
-  "ServerVersion": ">=0.7.0 <0.8.0",
+  "ServerVersion": ">=0.8.0-pre.8 <0.9.0",
   "Dependencies": {
     "thescar:HygunsPlugin": ">=7.0.0"
   },
