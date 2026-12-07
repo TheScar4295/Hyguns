@@ -18,6 +18,7 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 ## Fixed
 
 - Fixed grenades never being used up. `Frag_Throw` removed an item called `Frag`, but the grenade is `Weapon_Frag`. It now removes one `Weapon_Frag` before the grenade spawns, as vanilla's bomb throw does, so a throw with no grenade left does nothing.
+- Fixed the goblin flamethrower and the spray can burning targets through walls. Their shared flame selector skipped the line-of-sight test; it now runs it. The flame reach is unchanged.
 
 ## Compatibility Notes
 
@@ -30,5 +31,6 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Updated the pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`.
 - Moved Tin, Lead and Titanium ore generation to Update 8's WorldGen assets, with the same zones and numbers.
 - Grenades are used up when thrown.
+- Flames no longer go through walls.
 
 [Full changelog](FULL_CHANGELOG_URL)

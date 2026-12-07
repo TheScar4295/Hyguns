@@ -1,9 +1,10 @@
 {
   "Type": "Selector",
+  "$Comment": "Flames stop at walls.",
   "RunTime": 0.2,
   "Selector": {
     "Id": "Stab",
-    "TestLineOfSight": false,
+    "TestLineOfSight": true,
     "ExtendTop": 0.4,
     "ExtendLeft": 0.4,
     "ExtendRight": 0.4,
