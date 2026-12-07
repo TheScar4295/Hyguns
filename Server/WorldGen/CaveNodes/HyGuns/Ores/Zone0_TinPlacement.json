@@ -92,7 +92,8 @@
           ]
         }
       ],
-      "Weights": [99, 1, 0.1],
+      "$Comment": "Each Tin vein type has one weight.",
+      "Weights": [99, 1],
       "PitchSet": [0, 180],
       "YawSet": [0, 360]
     }
