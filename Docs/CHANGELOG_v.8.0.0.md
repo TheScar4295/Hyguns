@@ -20,6 +20,7 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Fixed grenades never being used up. `Frag_Throw` removed an item called `Frag`, but the grenade is `Weapon_Frag`. It now removes one `Weapon_Frag` before the grenade spawns, as vanilla's bomb throw does, so a throw with no grenade left does nothing.
 - Fixed the goblin flamethrower and the spray can burning targets through walls. Their shared flame selector skipped the line-of-sight test; it now runs it. The flame reach is unchanged.
 - Fixed the Trench Gun's movement animations. Walking played at speed 0, so the walk pose froze. The third-person backward walk used the first-person clip, and the first-person crouched backward walk used the forward clip. Each now uses its own clip.
+- Fixed guided bullets (scout ammo and guidance blocks) setting targets on fire. Their projectile config carried a burn branch copied from incendiary ammo, behind an effect check with an empty effect id. The branch is removed. Incendiary ammo still burns through its own hit interactions.
 
 ## Compatibility Notes
 
@@ -34,5 +35,6 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Grenades are used up when thrown.
 - Flames no longer go through walls.
 - Trench Gun walk animations play properly.
+- Guided bullets no longer set targets on fire.
 
 [Full changelog](FULL_CHANGELOG_URL)
