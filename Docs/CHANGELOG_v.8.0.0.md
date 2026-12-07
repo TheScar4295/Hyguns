@@ -37,5 +37,6 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Trench Gun walk animations play properly.
 - Guided bullets no longer set targets on fire.
 - Pistol reloads play their reload animation again.
+- The Thompson plays its reload sound when reloading.
 
 [Full changelog](FULL_CHANGELOG_URL)
