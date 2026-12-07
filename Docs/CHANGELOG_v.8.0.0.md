@@ -2,7 +2,7 @@
 
 ## Overview
 
-Version `8.0.0` updates the HyGuns content pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`. Weapons, items and NPCs are unchanged. The only content change is that Tin, Lead and Titanium ore generation moved to Update 8's new WorldGen asset format.
+Version `8.0.0` updates the HyGuns content pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`. Tin, Lead and Titanium ore generation moved to Update 8's new WorldGen asset format, and a few content bugs are fixed (see Fixed).
 
 ## Changed
 
@@ -15,6 +15,10 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - In Update 7 nothing seems to have loaded these files. Each zone listed its ores in its own cave list, which the pack never changed, and the 0.7.5 and 0.7.7 servers have no reader for `WorldGenOverlays`. So new worlds may show these ores for the first time.
 - Ore appears only in newly generated chunks. Chunks that already exist are not changed.
 
+## Fixed
+
+- Fixed grenades never being used up. `Frag_Throw` removed an item called `Frag`, but the grenade is `Weapon_Frag`. It now removes one `Weapon_Frag` before the grenade spawns, as vanilla's bomb throw does, so a throw with no grenade left does nothing.
+
 ## Compatibility Notes
 
 - Requires Hytale Server `>=0.8.0-pre.8 <0.9.0`. This version does not run on `0.7.x`; keep `7.1.0` for Update 7 servers.
@@ -25,5 +29,6 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 
 - Updated the pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`.
 - Moved Tin, Lead and Titanium ore generation to Update 8's WorldGen assets, with the same zones and numbers.
+- Grenades are used up when thrown.
 
 [Full changelog](FULL_CHANGELOG_URL)

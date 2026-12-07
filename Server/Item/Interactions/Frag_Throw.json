@@ -17,18 +17,21 @@
       }
     },
     {
-      "Type": "Projectile",
-      "Config": "Frag",
-      "Next": {
-        "Type": "Simple",
-        "RunTime": 0.2
+      "Type": "ModifyInventory",
+      "$Comment": "Uses up one grenade before it spawns, as vanilla Bomb_Throw does.",
+      "ItemToRemove": {
+        "Id": "Weapon_Frag",
+        "Quantity": 1
       }
     },
     {
-      "Type": "ModifyInventory",
-      "ItemToRemove": {
-        "Id": "Frag",
-        "Quantity": 1
+      "Type": "Projectile",
+      "OnItemChangeBehavior": "Ignore",
+      "Config": "Frag",
+      "Next": {
+        "Type": "Simple",
+        "RunTime": 0.2,
+        "OnItemChangeBehavior": "Ignore"
       }
     }
   ]
