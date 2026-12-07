@@ -1,4 +1,5 @@
 {
+  "$Comment": "Walk plays at speed 1, and each backward clip matches its view.",
   "Animations": {
     "Trench_Gun_Shoot": {
       "ThirdPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Attacks/TrenchGun_Shoot.blockyanim",
@@ -31,14 +32,14 @@
     },
     "Walk": {
       "FirstPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Walk_Shotgun1_FPS.blockyanim",
-      "Speed": 0,
+      "Speed": 1.0,
       "ThirdPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Walk_Shotgun1.blockyanim",
       "Looping": true
     },
     "WalkBackward": {
       "FirstPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Walk_Backward_Shotgun1_FPS.blockyanim",
       "Speed": 1.0,
-      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Walk_Backward_Shotgun1_FPS.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Walk_Backward_Shotgun1.blockyanim",
       "Looping": true
     },
     "Run": {
@@ -74,7 +75,7 @@
     "CrouchWalkBackward": {
       "BlendingDuration": 0.1,
       "ThirdPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Crouch_Walk_Backward_Shotgun1.blockyanim",
-      "FirstPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Crouch_Walk_Shotgun1_FPS.blockyanim",
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/TrenchGun/Ch_Gun/Shotguns/Crouch_Walk_Backward_Shotgun1_FPS.blockyanim",
       "Looping": true
     },
     "Jump": {
