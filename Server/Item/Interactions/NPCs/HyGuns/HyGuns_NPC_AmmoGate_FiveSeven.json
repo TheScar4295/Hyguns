@@ -39,7 +39,8 @@
     "Failed": {
       "Type": "Hyguns_Reload",
       "Effects": {
-        "ItemPlayerAnimationsId": "FiveSeven",
+        "$Comment": "Reload uses the pistol animation set.",
+        "ItemPlayerAnimationsId": "FiveSeven_Animations",
         "ItemAnimationId": "Reload",
         "WorldSoundEventId": "FiveSeven_Reload"
       }

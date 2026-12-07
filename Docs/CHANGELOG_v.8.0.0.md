@@ -36,5 +36,6 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Flames no longer go through walls.
 - Trench Gun walk animations play properly.
 - Guided bullets no longer set targets on fire.
+- Pistol reloads play their reload animation again.
 
 [Full changelog](FULL_CHANGELOG_URL)

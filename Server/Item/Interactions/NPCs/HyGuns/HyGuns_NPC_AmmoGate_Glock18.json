@@ -39,7 +39,8 @@
     "Failed": {
       "Type": "Hyguns_Reload",
       "Effects": {
-        "ItemPlayerAnimationsId": "Glock18",
+        "$Comment": "Reload uses the pistol animation set.",
+        "ItemPlayerAnimationsId": "Glock18_Animations",
         "ItemAnimationId": "Reload",
         "WorldSoundEventId": "Glock18_Reload"
       }

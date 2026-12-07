@@ -83,7 +83,8 @@
               "RunTime": 2.13333,
               "Effects": {
                 "ItemAnimationId": "Reload",
-                "ItemPlayerAnimationsId": "DesertEagle",
+                "$Comment": "Reload uses the pistol animation set.",
+                "ItemPlayerAnimationsId": "DesertEagle_Animations",
                 "ClearAnimationOnFinish": false,
                 "LocalSoundEventId": "DesertEagle_Reload",
                 "WorldSoundEventId": "DesertEagle_Reload"

@@ -39,7 +39,8 @@
     "Failed": {
       "Type": "Hyguns_Reload",
       "Effects": {
-        "ItemPlayerAnimationsId": "USPS",
+        "$Comment": "Reload uses the pistol animation set.",
+        "ItemPlayerAnimationsId": "USPS_Animations",
         "ItemAnimationId": "Reload",
         "WorldSoundEventId": "USPS_Reload"
       }
