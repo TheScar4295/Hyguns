@@ -230,6 +230,12 @@
       "Speed": 1,
       "BlendingDuration": 0.1
     },
+    "Reload": {
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/AK74M/Reload_FPS.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/AK74M/Reload.blockyanim",
+      "Speed": 1,
+      "BlendingDuration": 0.1
+    },
     "Shoot": {
       "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Rifle/Attacks/Shoot/Shoot.blockyanim",
       "ThirdPersonMoving": "Characters/Animations/Items/Dual_Handed/Rifle/Attacks/Shoot/Shoot_Moving.blockyanim",

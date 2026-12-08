@@ -38,6 +38,7 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Guided bullets no longer set targets on fire.
 - Pistol reloads play their reload animation again.
 - The Thompson plays its reload sound when reloading.
+- The AK-74M has its own reload animation (by Prokop).
 - Tin ore placement lists one weight per vein type.
 - Removed three unused Spray Can references.
 

@@ -80,7 +80,7 @@
             "0": {
               "Type": "Hyguns_Reload",
               "Effects": {
-                "ItemAnimationId": "Interact",
+                "ItemAnimationId": "Reload",
                 "LocalSoundEventId": "AK47_Reload",
                 "WorldSoundEventId": "AK47_Reload"
               }
