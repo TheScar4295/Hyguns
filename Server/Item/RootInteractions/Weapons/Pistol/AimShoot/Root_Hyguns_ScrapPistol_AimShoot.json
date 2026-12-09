@@ -19,7 +19,7 @@
           "LocalSoundEventId": "Local_USPS_Fire"
         },
         "Effects": {
-          "ItemAnimationId": "AimShoot",
+          "ItemAnimationId": "Shoot",
           "FirstPersonParticles": [
             {
               "SystemId": "RifleShooting",
