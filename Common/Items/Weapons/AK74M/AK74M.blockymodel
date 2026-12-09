@@ -1075,7 +1075,7 @@
               "id": "24",
               "name": "FUSE",
               "position": {"x": -4.25, "y": 4, "z": -12},
-              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "orientation": {"x": 0.15212, "y": 0, "z": 0, "w": 0.98836},
               "shape": {
                 "type": "box",
                 "offset": {"x": 0, "y": -0.09511, "z": 1.73376},
@@ -3364,6 +3364,995 @@
             },
             {
               "id": "68",
+              "name": "MAGAZINE_HAND",
+              "position": {"x": 0, "y": -0.71318, "z": 16.23802},
+              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "shape": {
+                "type": "box",
+                "offset": {"x": 0, "y": -0.80756, "z": -7.68463},
+                "stretch": {"x": 0.87813, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 4, "y": 1, "z": 2}
+                },
+                "textureLayout": {
+                  "back": {
+                    "offset": {"x": 327, "y": 395},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  },
+                  "right": {
+                    "offset": {"x": 325, "y": 395},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  },
+                  "front": {
+                    "offset": {"x": 333, "y": 395},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  },
+                  "left": {
+                    "offset": {"x": 331, "y": 395},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  },
+                  "top": {
+                    "offset": {"x": 331, "y": 395},
+                    "mirror": {"x": true, "y": true},
+                    "angle": 0
+                  },
+                  "bottom": {
+                    "offset": {"x": 335, "y": 393},
+                    "mirror": {"x": true, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "69",
+                  "name": "cube--C1",
+                  "position": {"x": 0, "y": 1.10727, "z": 7.69772},
+                  "orientation": {"x": 0.02181, "y": 0, "z": 0, "w": 0.99976},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": -1.5},
+                    "stretch": {"x": 0.99688, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 6, "z": 11},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 414, "y": 202},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 403, "y": 202},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 431, "y": 202},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 420, "y": 202},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 420, "y": 202},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 426, "y": 191},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "70",
+                  "name": "cube--C2",
+                  "position": {"x": -2.09682, "y": 5.14034, "z": 6.33308},
+                  "orientation": {"x": 0.02181, "y": 0.00048, "z": -0.02181, "w": 0.99952},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 1, "y": 2, "z": 11},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 288, "y": 80},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 277, "y": 80},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 300, "y": 80},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 289, "y": 80},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 289, "y": 80},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 290, "y": 69},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "71",
+                  "name": "cube--C3",
+                  "position": {"x": 2.09682, "y": 5.14034, "z": 6.33308},
+                  "orientation": {"x": 0.02181, "y": -0.00048, "z": 0.02181, "w": 0.99952},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 1, "y": 2, "z": 11},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 424, "y": 317},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 413, "y": 317},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 436, "y": 317},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 425, "y": 317},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 425, "y": 317},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 426, "y": 306},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "72",
+                  "name": "cube--C4",
+                  "position": {"x": 0, "y": 3.65756, "z": 15.50963},
+                  "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 2, "y": 1, "z": 1},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 36, "y": 437},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 35, "y": 437},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 39, "y": 437},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 38, "y": 437},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 38, "y": 437},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 40, "y": 436},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "73",
+                  "name": "cube--C5",
+                  "position": {"x": 0, "y": -7.44192, "z": 8.70504},
+                  "orientation": {"x": -0.04362, "y": 0, "z": 0, "w": 0.99905},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": -2},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 14, "z": 11},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 134, "y": 212},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 123, "y": 212},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 151, "y": 212},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 140, "y": 212},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 140, "y": 212},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 146, "y": 201},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "74",
+                  "name": "cube--C6",
+                  "position": {"x": 0, "y": -6.57434, "z": 1.31669},
+                  "orientation": {"x": -0.14349, "y": 0, "z": 0, "w": 0.98965},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 1.5, "z": 0.5},
+                    "stretch": {"x": 0.875, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 10, "z": 2},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 159, "y": 385},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 157, "y": 385},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 165, "y": 385},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 163, "y": 385},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 163, "y": 385},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 167, "y": 383},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "75",
+                  "name": "cube--C7",
+                  "position": {"x": -0.5, "y": -0.12104, "z": -0.6363},
+                  "orientation": {"x": 0.22495, "y": 0, "z": 0, "w": 0.97437},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0.5, "y": 2.5, "z": 0.5},
+                    "stretch": {"x": 0.875, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 3, "y": 4, "z": 2},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 113, "y": 285},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 111, "y": 285},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 118, "y": 285},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 116, "y": 285},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 116, "y": 285},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 119, "y": 283},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "76",
+                  "name": "cube--C8",
+                  "position": {"x": 0, "y": -18.83596, "z": 11.73354},
+                  "orientation": {"x": -0.20791, "y": 0, "z": 0, "w": 0.97815},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": -1, "z": -2},
+                    "stretch": {"x": 0.99688, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 17, "z": 11},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 134, "y": 183},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 123, "y": 183},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 151, "y": 183},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 140, "y": 183},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 140, "y": 183},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 146, "y": 172},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "77",
+                  "name": "cube--C9",
+                  "position": {"x": 0, "y": -35.01689, "z": 21.13167},
+                  "orientation": {"x": -0.32144, "y": 0, "z": 0, "w": 0.94693},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": -0.5, "z": -2.5},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 2, "z": 12},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 369, "y": 276},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 357, "y": 276},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 389, "y": 276},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 377, "y": 276},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 377, "y": 276},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 385, "y": 264},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "78",
+                  "name": "cube--C10",
+                  "position": {"x": 0, "y": -37.44624, "z": 20.46642},
+                  "orientation": {"x": -0.27983, "y": 0, "z": 0, "w": 0.96005},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 6.64788, "z": -0.63173},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 11, "z": 11},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 74, "y": 361},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 63, "y": 361},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 91, "y": 361},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 80, "y": 361},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 80, "y": 361},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 86, "y": 350},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "79",
+                  "name": "cube--C11",
+                  "position": {"x": 0, "y": -35.01689, "z": 21.13167},
+                  "orientation": {"x": -0.32144, "y": 0, "z": 0, "w": 0.94693},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": -0.5, "z": 5},
+                    "stretch": {"x": 1, "y": 0.99688, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 2, "z": 5},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 282, "y": 88},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 277, "y": 88},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 293, "y": 88},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 288, "y": 88},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 288, "y": 88},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 294, "y": 83},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "80",
+                  "name": "cube--C12",
+                  "position": {"x": 0, "y": -22.60242, "z": 19.62428},
+                  "orientation": {"x": -0.30071, "y": 0, "z": 0, "w": 0.95372},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": -6.2163, "z": -0.56574},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 11, "z": 4},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 283, "y": 422},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 279, "y": 422},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 291, "y": 422},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 287, "y": 422},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 287, "y": 422},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 291, "y": 418},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "81",
+                  "name": "cube--C13",
+                  "position": {"x": 0, "y": -22.60242, "z": 19.62428},
+                  "orientation": {"x": -0.2292, "y": 0, "z": 0, "w": 0.97338},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 6.23164, "z": -0.3593},
+                    "stretch": {"x": 1.00313, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 16, "z": 4},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 47, "y": 390},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 43, "y": 390},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 55, "y": 390},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 51, "y": 390},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 51, "y": 390},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 55, "y": 386},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "82",
+                  "name": "cube--C14",
+                  "position": {"x": 0, "y": -7.44192, "z": 8.63004},
+                  "orientation": {"x": -0.0654, "y": 0, "z": 0, "w": 0.99786},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": -1.5, "z": 5.5},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 15, "z": 4},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 421, "y": 340},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 417, "y": 340},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 429, "y": 340},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 425, "y": 340},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 425, "y": 340},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 429, "y": 336},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "83",
+                  "name": "cube--C15",
+                  "position": {"x": 0, "y": 0.80756, "z": 7.50963},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": 6},
+                    "stretch": {"x": 1.00313, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 6, "z": 4},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 151, "y": 426},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 147, "y": 426},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 159, "y": 426},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 155, "y": 426},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 155, "y": 426},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 159, "y": 422},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "84",
+                  "name": "cube--C16",
+                  "position": {"x": 0, "y": 0.80756, "z": 7.30963},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 3.5, "z": 7.5},
+                    "stretch": {"x": 0.87813, "y": 1, "z": 0.625},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 1, "z": 1},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 158, "y": 397},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 157, "y": 397},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 163, "y": 397},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 162, "y": 397},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 162, "y": 397},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 166, "y": 396},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "85",
+                  "name": "cube--C17",
+                  "position": {"x": -1.52659, "y": 4.19659, "z": 13.45314},
+                  "orientation": {"x": 0.01273, "y": 0.06523, "z": -0.00673, "w": 0.99777},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": -2},
+                    "stretch": {"x": 0.5, "y": 1.25, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 1, "y": 1, "z": 6},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 302, "y": 435},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 296, "y": 435},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 309, "y": 435},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 303, "y": 435},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 303, "y": 435},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 304, "y": 429},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "86",
+                  "name": "cube--C18",
+                  "position": {"x": 1.52659, "y": 4.19659, "z": 13.45314},
+                  "orientation": {"x": 0.01273, "y": -0.06523, "z": 0.00673, "w": 0.99777},
+                  "shape": {
+                    "type": "box",
+                    "offset": {"x": 0, "y": 0, "z": -2},
+                    "stretch": {"x": 0.5, "y": 1.25, "z": 1},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 1, "y": 1, "z": 6},
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "back": {
+                        "offset": {"x": 436, "y": 29},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "right": {
+                        "offset": {"x": 430, "y": 29},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "front": {
+                        "offset": {"x": 443, "y": 29},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "left": {
+                        "offset": {"x": 437, "y": 29},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      },
+                      "top": {
+                        "offset": {"x": 437, "y": 29},
+                        "mirror": {"x": true, "y": true},
+                        "angle": 0
+                      },
+                      "bottom": {
+                        "offset": {"x": 438, "y": 23},
+                        "mirror": {"x": true, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "87",
               "name": "MAG_RELEASE",
               "position": {"x": 0, "y": -6.7, "z": 5.49289},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -3382,7 +4371,7 @@
               },
               "children": [
                 {
-                  "id": "69",
+                  "id": "88",
                   "name": "bone--C1",
                   "position": {"x": 0, "y": 1.5, "z": 0.05},
                   "orientation": {"x": 0.10887, "y": 0, "z": 0, "w": 0.99406},
@@ -3434,7 +4423,7 @@
                   }
                 },
                 {
-                  "id": "70",
+                  "id": "89",
                   "name": "cube--C2",
                   "position": {"x": 0, "y": -1.2, "z": 0.425},
                   "orientation": {"x": 0.08716, "y": 0, "z": 0, "w": 0.99619},
@@ -3486,7 +4475,7 @@
                   }
                 },
                 {
-                  "id": "71",
+                  "id": "90",
                   "name": "cube--C3",
                   "position": {"x": 0, "y": -0.84129, "z": -0.51058},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -3540,7 +4529,7 @@
               ]
             },
             {
-              "id": "72",
+              "id": "91",
               "name": "Return_Spring",
               "position": {"x": 0, "y": 8, "z": -22},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -3591,7 +4580,7 @@
               },
               "children": [
                 {
-                  "id": "73",
+                  "id": "92",
                   "name": "Ret_Spring--C1",
                   "position": {"x": 0, "y": 4.74186, "z": 51.16198},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -3643,7 +4632,7 @@
                   }
                 },
                 {
-                  "id": "74",
+                  "id": "93",
                   "name": "Ret_Spring--C2",
                   "position": {"x": -0.5, "y": 5.25, "z": 2.95},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -3695,7 +4684,7 @@
                   }
                 },
                 {
-                  "id": "75",
+                  "id": "94",
                   "name": "SPRING_1",
                   "position": {"x": 0, "y": 4.74897, "z": 8.16198},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -3714,7 +4703,7 @@
                   },
                   "children": [
                     {
-                      "id": "76",
+                      "id": "95",
                       "name": "SPRING_1--C1",
                       "position": {"x": 0, "y": 0, "z": 0},
                       "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -3766,7 +4755,7 @@
                       }
                     },
                     {
-                      "id": "77",
+                      "id": "96",
                       "name": "SPRING_2",
                       "position": {"x": 0, "y": 0, "z": 11},
                       "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -3785,7 +4774,7 @@
                       },
                       "children": [
                         {
-                          "id": "78",
+                          "id": "97",
                           "name": "SPRING_2--C1",
                           "position": {"x": 0, "y": 0, "z": 0},
                           "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -3837,7 +4826,7 @@
                           }
                         },
                         {
-                          "id": "79",
+                          "id": "98",
                           "name": "SPRING_3",
                           "position": {"x": 0, "y": 0, "z": 27},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -3856,7 +4845,7 @@
                           },
                           "children": [
                             {
-                              "id": "80",
+                              "id": "99",
                               "name": "SPRING_3--C1",
                               "position": {"x": 0, "y": 0, "z": 0},
                               "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -3914,7 +4903,7 @@
                   ]
                 },
                 {
-                  "id": "81",
+                  "id": "100",
                   "name": "Ret_Spring--C3",
                   "position": {"x": 0, "y": 1.38358, "z": 0.8157},
                   "orientation": {"x": 0.35837, "y": 0, "z": 0, "w": 0.93358},
@@ -3966,7 +4955,7 @@
                   }
                 },
                 {
-                  "id": "82",
+                  "id": "101",
                   "name": "Ret_Spring--C4",
                   "position": {"x": -0.5, "y": 2.48358, "z": -0.0843},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -4018,7 +5007,7 @@
                   }
                 },
                 {
-                  "id": "83",
+                  "id": "102",
                   "name": "Ret_Spring--C5",
                   "position": {"x": 0, "y": 2.88114, "z": -1.16201},
                   "orientation": {"x": 0.21218, "y": 0, "z": 0, "w": 0.97723},
@@ -4072,7 +5061,7 @@
               ]
             },
             {
-              "id": "84",
+              "id": "103",
               "name": "Sight",
               "position": {"x": 0.525, "y": 17.60103, "z": 40.33091},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -4123,7 +5112,7 @@
               },
               "children": [
                 {
-                  "id": "85",
+                  "id": "104",
                   "name": "Sircles",
                   "position": {"x": 0, "y": -0.19645, "z": -10},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -4142,7 +5131,7 @@
                   },
                   "children": [
                     {
-                      "id": "86",
+                      "id": "105",
                       "name": "cube--C1",
                       "position": {"x": 0, "y": 0, "z": 0},
                       "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -4194,7 +5183,7 @@
                       }
                     },
                     {
-                      "id": "87",
+                      "id": "106",
                       "name": "cube--C2",
                       "position": {"x": 0, "y": 0, "z": 0},
                       "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -4246,7 +5235,7 @@
                       }
                     },
                     {
-                      "id": "88",
+                      "id": "107",
                       "name": "cube--C3",
                       "position": {"x": 0, "y": 0, "z": 0},
                       "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -4300,7 +5289,7 @@
                   ]
                 },
                 {
-                  "id": "89",
+                  "id": "108",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": 0.875, "z": -11.7},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -4352,7 +5341,7 @@
                   }
                 },
                 {
-                  "id": "90",
+                  "id": "109",
                   "name": "cube--C2",
                   "position": {"x": 0, "y": 0.875, "z": -11.7},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -4404,7 +5393,7 @@
                   }
                 },
                 {
-                  "id": "91",
+                  "id": "110",
                   "name": "cube--C3",
                   "position": {"x": 0, "y": 0.875, "z": -11.7},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -4456,7 +5445,7 @@
                   }
                 },
                 {
-                  "id": "92",
+                  "id": "111",
                   "name": "cube--C4",
                   "position": {"x": 0, "y": 0, "z": -7.5},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -4508,7 +5497,7 @@
                   }
                 },
                 {
-                  "id": "93",
+                  "id": "112",
                   "name": "cube--C5",
                   "position": {"x": 0.525, "y": 0.05, "z": 0.29289},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -4564,7 +5553,7 @@
           ]
         },
         {
-          "id": "94",
+          "id": "113",
           "name": "RECEIVER_BARREL_ASSEMBLY",
           "position": {"x": 0, "y": 0.69897, "z": 30.41198},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -4615,7 +5604,7 @@
           },
           "children": [
             {
-              "id": "95",
+              "id": "114",
               "name": "DTK",
               "position": {"x": 0, "y": -1.05711, "z": 141},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -4634,7 +5623,7 @@
               },
               "children": [
                 {
-                  "id": "96",
+                  "id": "115",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": -2.44289, "z": -5.25},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -4686,7 +5675,7 @@
                   }
                 },
                 {
-                  "id": "97",
+                  "id": "116",
                   "name": "cube--C2",
                   "position": {"x": 0, "y": -2.44289, "z": -5.5},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -4738,7 +5727,7 @@
                   }
                 },
                 {
-                  "id": "98",
+                  "id": "117",
                   "name": "cube--C3",
                   "position": {"x": 0, "y": -2.44289, "z": -5.5},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -4790,7 +5779,7 @@
                   }
                 },
                 {
-                  "id": "99",
+                  "id": "118",
                   "name": "cube--C4",
                   "position": {"x": 0, "y": -2.44289, "z": -5.5},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -4842,7 +5831,7 @@
                   }
                 },
                 {
-                  "id": "100",
+                  "id": "119",
                   "name": "cube--C5",
                   "position": {"x": 0, "y": -2.44289, "z": -5.5},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -4894,7 +5883,7 @@
                   }
                 },
                 {
-                  "id": "101",
+                  "id": "120",
                   "name": "cube--C6",
                   "position": {"x": 0, "y": -2.4, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -4946,7 +5935,7 @@
                   }
                 },
                 {
-                  "id": "102",
+                  "id": "121",
                   "name": "cube--C7",
                   "position": {"x": 0, "y": -1.65, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -5000,7 +5989,7 @@
               ]
             },
             {
-              "id": "103",
+              "id": "122",
               "name": "Handle",
               "position": {"x": 0, "y": -9.90974, "z": 1.19045},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -5051,7 +6040,7 @@
               },
               "children": [
                 {
-                  "id": "104",
+                  "id": "123",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": 2, "z": -6.85},
                   "orientation": {"x": -0.15212, "y": 0, "z": 0, "w": 0.98836},
@@ -5103,7 +6092,7 @@
                   }
                 },
                 {
-                  "id": "105",
+                  "id": "124",
                   "name": "cube--C2",
                   "position": {"x": -4.5, "y": 0.5, "z": -1.2},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -5155,7 +6144,7 @@
                   }
                 },
                 {
-                  "id": "106",
+                  "id": "125",
                   "name": "cube--C3",
                   "position": {"x": 0, "y": -9.44221, "z": -3.72545},
                   "orientation": {"x": 0.15212, "y": 0, "z": 0, "w": 0.98836},
@@ -5207,7 +6196,7 @@
                   }
                 },
                 {
-                  "id": "107",
+                  "id": "126",
                   "name": "cube--C4",
                   "position": {"x": -0.5, "y": -18.78009, "z": -5.82879},
                   "orientation": {"x": 0.19509, "y": 0, "z": 0, "w": 0.98079},
@@ -5259,7 +6248,7 @@
                   }
                 },
                 {
-                  "id": "108",
+                  "id": "127",
                   "name": "cube--C5",
                   "position": {"x": 0, "y": -4.97771, "z": 12.32133},
                   "orientation": {"x": -0.01309, "y": 0, "z": 0, "w": 0.99991},
@@ -5311,7 +6300,7 @@
                   }
                 },
                 {
-                  "id": "109",
+                  "id": "128",
                   "name": "cube--C6",
                   "position": {"x": 0, "y": -4.04038, "z": 6.43342},
                   "orientation": {"x": -0.25882, "y": 0, "z": 0, "w": 0.96593},
@@ -5363,7 +6352,7 @@
                   }
                 },
                 {
-                  "id": "110",
+                  "id": "129",
                   "name": "cube--C7",
                   "position": {"x": 0, "y": -0.76538, "z": 17.93342},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -5415,7 +6404,7 @@
                   }
                 },
                 {
-                  "id": "111",
+                  "id": "130",
                   "name": "cube--C8",
                   "position": {"x": 0, "y": -0.66538, "z": 5.78342},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -5467,7 +6456,7 @@
                   }
                 },
                 {
-                  "id": "112",
+                  "id": "131",
                   "name": "cube--C9",
                   "position": {"x": 0, "y": 0.8, "z": 20.675},
                   "orientation": {"x": 0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -5521,7 +6510,7 @@
               ]
             },
             {
-              "id": "113",
+              "id": "132",
               "name": "Forend",
               "position": {"x": 0, "y": -2.41421, "z": 74},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -5572,7 +6561,7 @@
               },
               "children": [
                 {
-                  "id": "114",
+                  "id": "133",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": 3.15, "z": 18.375},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -5624,7 +6613,7 @@
                   }
                 },
                 {
-                  "id": "115",
+                  "id": "134",
                   "name": "cube--C2",
                   "position": {"x": 0, "y": -7.60841, "z": -75.51595},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -5676,7 +6665,7 @@
                   }
                 },
                 {
-                  "id": "116",
+                  "id": "135",
                   "name": "cube--C3",
                   "position": {"x": -2.10773, "y": -3.54408, "z": 1.37644},
                   "orientation": {"x": -0.02119, "y": -0.00519, "z": -0.23763, "w": 0.97111},
@@ -5728,7 +6717,7 @@
                   }
                 },
                 {
-                  "id": "117",
+                  "id": "136",
                   "name": "cube--C4",
                   "position": {"x": 2.10773, "y": -3.54408, "z": 1.37644},
                   "orientation": {"x": -0.02119, "y": 0.00519, "z": 0.23763, "w": 0.97111},
@@ -5780,7 +6769,7 @@
                   }
                 },
                 {
-                  "id": "118",
+                  "id": "137",
                   "name": "cube--C5",
                   "position": {"x": 0, "y": -1.86009, "z": 4.00558},
                   "orientation": {"x": -0.01304, "y": -0.00114, "z": -0.08715, "w": 0.99611},
@@ -5832,7 +6821,7 @@
                   }
                 },
                 {
-                  "id": "119",
+                  "id": "138",
                   "name": "cube--C6",
                   "position": {"x": 0, "y": -7.03302, "z": -11.8375},
                   "orientation": {"x": -0.19509, "y": 0, "z": 0, "w": 0.98079},
@@ -5884,7 +6873,7 @@
                   }
                 },
                 {
-                  "id": "120",
+                  "id": "139",
                   "name": "cube--C7",
                   "position": {"x": 0, "y": -3.43341, "z": 0.02782},
                   "orientation": {"x": -0.00848, "y": 0.00208, "z": 0.23768, "w": 0.9713},
@@ -5936,7 +6925,7 @@
                   }
                 },
                 {
-                  "id": "121",
+                  "id": "140",
                   "name": "cube--C8",
                   "position": {"x": 0, "y": -6.25841, "z": -76.39095},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -5988,7 +6977,7 @@
                   }
                 },
                 {
-                  "id": "122",
+                  "id": "141",
                   "name": "cube--C9",
                   "position": {"x": 0, "y": -3.43341, "z": 0.02782},
                   "orientation": {"x": -0.00872, "y": 0, "z": 0, "w": 0.99996},
@@ -6040,7 +7029,7 @@
                   }
                 },
                 {
-                  "id": "123",
+                  "id": "142",
                   "name": "cube--C10",
                   "position": {"x": 0, "y": -3.43341, "z": 0.02782},
                   "orientation": {"x": -0.00848, "y": -0.00208, "z": -0.23768, "w": 0.9713},
@@ -6092,7 +7081,7 @@
                   }
                 },
                 {
-                  "id": "124",
+                  "id": "143",
                   "name": "cube--C11",
                   "position": {"x": 0, "y": -1.86009, "z": 4.00558},
                   "orientation": {"x": -0.01304, "y": 0.00114, "z": 0.08715, "w": 0.99611},
@@ -6146,7 +7135,7 @@
               ]
             },
             {
-              "id": "125",
+              "id": "144",
               "name": "Cover",
               "position": {"x": 0, "y": 0.54897, "z": 2.91198},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -6197,7 +7186,7 @@
               },
               "children": [
                 {
-                  "id": "126",
+                  "id": "145",
                   "name": "Cover--C1",
                   "position": {"x": -1.84683, "y": -0.58519, "z": -10.525},
                   "orientation": {"x": 0, "y": 0, "z": -0.13485, "w": 0.99087},
@@ -6249,7 +7238,7 @@
                   }
                 },
                 {
-                  "id": "127",
+                  "id": "146",
                   "name": "Cover--C2",
                   "position": {"x": 0, "y": -6.47611, "z": -29.49893},
                   "orientation": {"x": 0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -6301,7 +7290,7 @@
                   }
                 },
                 {
-                  "id": "128",
+                  "id": "147",
                   "name": "Cover--C3",
                   "position": {"x": 1.85919, "y": -3.13872, "z": -25.62614},
                   "orientation": {"x": 0.3584, "y": 0.06682, "z": 0.13128, "w": 0.92187},
@@ -6353,7 +7342,7 @@
                   }
                 },
                 {
-                  "id": "129",
+                  "id": "148",
                   "name": "Cover--C4",
                   "position": {"x": -1.85919, "y": -3.13872, "z": -25.62614},
                   "orientation": {"x": 0.3584, "y": -0.06682, "z": -0.13128, "w": 0.92187},
@@ -6405,7 +7394,7 @@
                   }
                 },
                 {
-                  "id": "130",
+                  "id": "149",
                   "name": "Cover--C5",
                   "position": {"x": 0, "y": -5.21346, "z": -25.29896},
                   "orientation": {"x": 0.37056, "y": 0, "z": 0, "w": 0.92881},
@@ -6457,7 +7446,7 @@
                   }
                 },
                 {
-                  "id": "131",
+                  "id": "150",
                   "name": "Cover--C6",
                   "position": {"x": 0, "y": -5.21346, "z": -25.27396},
                   "orientation": {"x": 0.37056, "y": 0, "z": 0, "w": 0.92881},
@@ -6509,7 +7498,7 @@
                   }
                 },
                 {
-                  "id": "132",
+                  "id": "151",
                   "name": "Cover--C7",
                   "position": {"x": 1.84683, "y": -0.58519, "z": -10.525},
                   "orientation": {"x": 0, "y": 0, "z": 0.13485, "w": 0.99087},
@@ -6561,7 +7550,7 @@
                   }
                 },
                 {
-                  "id": "133",
+                  "id": "152",
                   "name": "Cover--C8",
                   "position": {"x": 3.45, "y": -6, "z": 0.475},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -6613,7 +7602,7 @@
                   }
                 },
                 {
-                  "id": "134",
+                  "id": "153",
                   "name": "Cover--C9",
                   "position": {"x": 0.05, "y": -7, "z": -15.025},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -6665,7 +7654,7 @@
                   }
                 },
                 {
-                  "id": "135",
+                  "id": "154",
                   "name": "Cover--C10",
                   "position": {"x": -4.2, "y": -5.34614, "z": -11.52926},
                   "orientation": {"x": 0.36209, "y": 0.01581, "z": -0.04065, "w": 0.93112},
@@ -6717,7 +7706,7 @@
                   }
                 },
                 {
-                  "id": "136",
+                  "id": "155",
                   "name": "Cover--C11",
                   "position": {"x": -3.5, "y": -4.12114, "z": -2.02926},
                   "orientation": {"x": 0.00285, "y": 0.02163, "z": 0.1305, "w": 0.99121},
@@ -6769,7 +7758,7 @@
                   }
                 },
                 {
-                  "id": "137",
+                  "id": "156",
                   "name": "Cover--C12",
                   "position": {"x": -1.84683, "y": -0.58519, "z": -10.525},
                   "orientation": {"x": 0, "y": 0, "z": -0.13485, "w": 0.99087},
@@ -6823,7 +7812,7 @@
               ]
             },
             {
-              "id": "138",
+              "id": "157",
               "name": "gaz_tube",
               "position": {"x": 0, "y": 6.08579, "z": 92.1},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -6874,7 +7863,7 @@
               },
               "children": [
                 {
-                  "id": "139",
+                  "id": "158",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": 1.925, "z": 1},
                   "orientation": {"x": 0.00436, "y": 0, "z": 0, "w": 0.99999},
@@ -6926,7 +7915,7 @@
                   }
                 },
                 {
-                  "id": "140",
+                  "id": "159",
                   "name": "cube--C2",
                   "position": {"x": 2.44927, "y": 2.9112, "z": 1},
                   "orientation": {"x": 0, "y": 0, "z": 0.27983, "w": 0.96005},
@@ -6978,7 +7967,7 @@
                   }
                 },
                 {
-                  "id": "141",
+                  "id": "160",
                   "name": "cube--C3",
                   "position": {"x": 2.34927, "y": 2.6612, "z": -9.9},
                   "orientation": {"x": 0, "y": 0, "z": 0.27983, "w": 0.96005},
@@ -7030,7 +8019,7 @@
                   }
                 },
                 {
-                  "id": "142",
+                  "id": "161",
                   "name": "cube--C4",
                   "position": {"x": 0, "y": 1.675, "z": -9.9},
                   "orientation": {"x": 0.00436, "y": 0, "z": 0, "w": 0.99999},
@@ -7082,7 +8071,7 @@
                   }
                 },
                 {
-                  "id": "143",
+                  "id": "162",
                   "name": "cube--C5",
                   "position": {"x": 0, "y": 1.675, "z": -9.9},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -7134,7 +8123,7 @@
                   }
                 },
                 {
-                  "id": "144",
+                  "id": "163",
                   "name": "cube--C6",
                   "position": {"x": 0, "y": 1.825, "z": -21.3},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -7186,7 +8175,7 @@
                   }
                 },
                 {
-                  "id": "145",
+                  "id": "164",
                   "name": "cube--C7",
                   "position": {"x": 2.44927, "y": 3.0112, "z": -21.3},
                   "orientation": {"x": 0, "y": 0, "z": 0.27983, "w": 0.96005},
@@ -7238,7 +8227,7 @@
                   }
                 },
                 {
-                  "id": "146",
+                  "id": "165",
                   "name": "cube--C8",
                   "position": {"x": 0, "y": 2.025, "z": -21.325},
                   "orientation": {"x": 0.00436, "y": 0, "z": 0, "w": 0.99999},
@@ -7290,7 +8279,7 @@
                   }
                 },
                 {
-                  "id": "147",
+                  "id": "166",
                   "name": "cube--C9",
                   "position": {"x": 0, "y": 0.375, "z": 0.1},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -7342,7 +8331,7 @@
                   }
                 },
                 {
-                  "id": "148",
+                  "id": "167",
                   "name": "cube--C10",
                   "position": {"x": 0, "y": 0.375, "z": 3.1},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -7394,7 +8383,7 @@
                   }
                 },
                 {
-                  "id": "149",
+                  "id": "168",
                   "name": "cube--C11",
                   "position": {"x": -2.34927, "y": 2.6612, "z": -9.9},
                   "orientation": {"x": 0, "y": 0, "z": -0.27983, "w": 0.96005},
@@ -7446,7 +8435,7 @@
                   }
                 },
                 {
-                  "id": "150",
+                  "id": "169",
                   "name": "cube--C12",
                   "position": {"x": -2.44927, "y": 3.0112, "z": -21.3},
                   "orientation": {"x": 0, "y": 0, "z": -0.27983, "w": 0.96005},
@@ -7498,7 +8487,7 @@
                   }
                 },
                 {
-                  "id": "151",
+                  "id": "170",
                   "name": "cube--C13",
                   "position": {"x": -2.44927, "y": 2.9112, "z": 1},
                   "orientation": {"x": 0, "y": 0, "z": -0.27983, "w": 0.96005},
@@ -7552,7 +8541,7 @@
               ]
             },
             {
-              "id": "152",
+              "id": "171",
               "name": "sight_post",
               "position": {"x": 0, "y": 7.28579, "z": 130.25},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -7603,7 +8592,7 @@
               },
               "children": [
                 {
-                  "id": "153",
+                  "id": "172",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": 0, "z": -0.15},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -7655,7 +8644,7 @@
                   }
                 },
                 {
-                  "id": "154",
+                  "id": "173",
                   "name": "cube--C2",
                   "position": {"x": 0, "y": -1.5, "z": -0.4},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -7707,7 +8696,7 @@
                   }
                 },
                 {
-                  "id": "155",
+                  "id": "174",
                   "name": "cube--C3",
                   "position": {"x": 0, "y": -2.2, "z": -0.4},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -7759,7 +8748,7 @@
                   }
                 },
                 {
-                  "id": "156",
+                  "id": "175",
                   "name": "cube--C4",
                   "position": {"x": 0, "y": -1.92929, "z": -0.42753},
                   "orientation": {"x": 0.13053, "y": 0, "z": 0, "w": 0.99144},
@@ -7811,7 +8800,7 @@
                   }
                 },
                 {
-                  "id": "157",
+                  "id": "176",
                   "name": "cube--C5",
                   "position": {"x": 0.5, "y": -0.4218, "z": -1.63228},
                   "orientation": {"x": 0.13053, "y": 0, "z": 0, "w": 0.99144},
@@ -7863,7 +8852,7 @@
                   }
                 },
                 {
-                  "id": "158",
+                  "id": "177",
                   "name": "cube--C6",
                   "position": {"x": -1.3252, "y": 4.14674, "z": 0.30088},
                   "orientation": {"x": -0.00114, "y": 0.01742, "z": -0.06539, "w": 0.99771},
@@ -7915,7 +8904,7 @@
                   }
                 },
                 {
-                  "id": "159",
+                  "id": "178",
                   "name": "cube--C7",
                   "position": {"x": -1.30481, "y": 2.75813, "z": -0.29454},
                   "orientation": {"x": 0.06441, "y": 0.01136, "z": 0.08697, "w": 0.99406},
@@ -7967,7 +8956,7 @@
                   }
                 },
                 {
-                  "id": "160",
+                  "id": "179",
                   "name": "cube--C8",
                   "position": {"x": 1.3252, "y": 4.14674, "z": 0.30088},
                   "orientation": {"x": -0.00114, "y": -0.01742, "z": 0.06539, "w": 0.99771},
@@ -8019,7 +9008,7 @@
                   }
                 },
                 {
-                  "id": "161",
+                  "id": "180",
                   "name": "cube--C9",
                   "position": {"x": 1.30481, "y": 2.75813, "z": -0.29454},
                   "orientation": {"x": 0.06441, "y": -0.01136, "z": -0.08697, "w": 0.99406},
@@ -8071,7 +9060,7 @@
                   }
                 },
                 {
-                  "id": "162",
+                  "id": "181",
                   "name": "cube--C10",
                   "position": {"x": 0, "y": 2.37048, "z": 0.80832},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8123,7 +9112,7 @@
                   }
                 },
                 {
-                  "id": "163",
+                  "id": "182",
                   "name": "cube--C11",
                   "position": {"x": 0, "y": 2.825, "z": 1.1},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8177,7 +9166,7 @@
               ]
             },
             {
-              "id": "164",
+              "id": "183",
               "name": "cleaning_rod",
               "position": {"x": 0, "y": -4.42843, "z": 113.25},
               "orientation": {"x": -0.00436, "y": 0, "z": 0, "w": 0.99999},
@@ -8196,7 +9185,7 @@
               },
               "children": [
                 {
-                  "id": "165",
+                  "id": "184",
                   "name": "cube--C1",
                   "position": {"x": 0, "y": 0, "z": -16.25},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -8248,7 +9237,7 @@
                   }
                 },
                 {
-                  "id": "166",
+                  "id": "185",
                   "name": "cube--C2",
                   "position": {"x": 0, "y": 0, "z": 17.75},
                   "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -8302,7 +9291,7 @@
               ]
             },
             {
-              "id": "167",
+              "id": "186",
               "name": "OPTIC_RAIL",
               "position": {"x": 1.5, "y": -4.39952, "z": 27.02181},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8353,7 +9342,7 @@
               },
               "children": [
                 {
-                  "id": "168",
+                  "id": "187",
                   "name": "cube--C1",
                   "position": {"x": -2.5, "y": -0.49952, "z": 8.42181},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8405,7 +9394,7 @@
                   }
                 },
                 {
-                  "id": "169",
+                  "id": "188",
                   "name": "cube--C2",
                   "position": {"x": -2.5, "y": -0.47452, "z": 9.27181},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8457,7 +9446,7 @@
                   }
                 },
                 {
-                  "id": "170",
+                  "id": "189",
                   "name": "cube--C3",
                   "position": {"x": -2.5, "y": -0.47452, "z": 8.52181},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8509,7 +9498,7 @@
                   }
                 },
                 {
-                  "id": "171",
+                  "id": "190",
                   "name": "cube--C4",
                   "position": {"x": -2.5, "y": -0.49952, "z": 8.52181},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8561,7 +9550,7 @@
                   }
                 },
                 {
-                  "id": "172",
+                  "id": "191",
                   "name": "cube--C5",
                   "position": {"x": 0, "y": -2.8, "z": 2.5},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -8613,7 +9602,7 @@
                   }
                 },
                 {
-                  "id": "173",
+                  "id": "192",
                   "name": "cube--C6",
                   "position": {"x": -2.5, "y": 1.40048, "z": 9.22181},
                   "orientation": {"x": 0.13053, "y": 0, "z": 0, "w": 0.99144},
@@ -8665,7 +9654,7 @@
                   }
                 },
                 {
-                  "id": "174",
+                  "id": "193",
                   "name": "cube--C7",
                   "position": {"x": 0.75, "y": -0.85103, "z": 2.36198},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -8719,7 +9708,7 @@
               ]
             },
             {
-              "id": "175",
+              "id": "194",
               "name": "details",
               "position": {"x": 0, "y": -3.45103, "z": 29.91198},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -8770,7 +9759,7 @@
               },
               "children": [
                 {
-                  "id": "176",
+                  "id": "195",
                   "name": "cube--C1",
                   "position": {"x": 3.61066, "y": -6.85, "z": -56.40355},
                   "orientation": {"x": 0, "y": 0.38268, "z": 0, "w": 0.92388},
@@ -8822,7 +9811,7 @@
                   }
                 },
                 {
-                  "id": "177",
+                  "id": "196",
                   "name": "cube--C2",
                   "position": {"x": 3.61066, "y": -6.85, "z": -56.40355},
                   "orientation": {"x": 0, "y": 0.38268, "z": 0, "w": 0.92388},
@@ -8874,7 +9863,7 @@
                   }
                 },
                 {
-                  "id": "178",
+                  "id": "197",
                   "name": "cube--C3",
                   "position": {"x": 4, "y": -7.25103, "z": -52.83802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -8926,7 +9915,7 @@
                   }
                 },
                 {
-                  "id": "179",
+                  "id": "198",
                   "name": "cube--C4",
                   "position": {"x": -0.5, "y": -9.80103, "z": -52.08802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -8978,7 +9967,7 @@
                   }
                 },
                 {
-                  "id": "180",
+                  "id": "199",
                   "name": "cube--C5",
                   "position": {"x": -0.75, "y": -6.30103, "z": -46.03802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9030,7 +10019,7 @@
                   }
                 },
                 {
-                  "id": "181",
+                  "id": "200",
                   "name": "cube--C6",
                   "position": {"x": -0.75, "y": -6.30103, "z": -46.03802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9082,7 +10071,7 @@
                   }
                 },
                 {
-                  "id": "182",
+                  "id": "201",
                   "name": "cube--C7",
                   "position": {"x": -0.5, "y": -3.30103, "z": -53.58802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9134,7 +10123,7 @@
                   }
                 },
                 {
-                  "id": "183",
+                  "id": "202",
                   "name": "cube--C8",
                   "position": {"x": -0.25, "y": -7.30103, "z": -54.83802},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -9186,7 +10175,7 @@
                   }
                 },
                 {
-                  "id": "184",
+                  "id": "203",
                   "name": "cube--C9",
                   "position": {"x": -0.5, "y": -9.00103, "z": -24.38802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9238,7 +10227,7 @@
                   }
                 },
                 {
-                  "id": "185",
+                  "id": "204",
                   "name": "cube--C10",
                   "position": {"x": -0.5, "y": -3.50103, "z": 1.86198},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9290,7 +10279,7 @@
                   }
                 },
                 {
-                  "id": "186",
+                  "id": "205",
                   "name": "cube--C11",
                   "position": {"x": 0, "y": -0.75103, "z": 1.86198},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9342,7 +10331,7 @@
                   }
                 },
                 {
-                  "id": "187",
+                  "id": "206",
                   "name": "cube--C12",
                   "position": {"x": -0.5, "y": -3.50103, "z": -1.88802},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9394,7 +10383,7 @@
                   }
                 },
                 {
-                  "id": "188",
+                  "id": "207",
                   "name": "cube--C13",
                   "position": {"x": 0, "y": -5.61421, "z": 59.9},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9446,7 +10435,7 @@
                   }
                 },
                 {
-                  "id": "189",
+                  "id": "208",
                   "name": "cube--C14",
                   "position": {"x": 0, "y": -5.61421, "z": 71.9},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9498,7 +10487,7 @@
                   }
                 },
                 {
-                  "id": "190",
+                  "id": "209",
                   "name": "cube--C15",
                   "position": {"x": 5.65, "y": -5.62603, "z": 37.91198},
                   "orientation": {"x": 0, "y": 0, "z": 0.08716, "w": 0.99619},
@@ -9550,7 +10539,7 @@
                   }
                 },
                 {
-                  "id": "191",
+                  "id": "210",
                   "name": "cube--C16",
                   "position": {"x": 6.4, "y": -2.92603, "z": 37.91198},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9602,7 +10591,7 @@
                   }
                 },
                 {
-                  "id": "192",
+                  "id": "211",
                   "name": "cube--C17",
                   "position": {"x": 5.65, "y": -1.25103, "z": 37.91198},
                   "orientation": {"x": 0, "y": 0, "z": -0.08716, "w": 0.99619},
@@ -9654,7 +10643,7 @@
                   }
                 },
                 {
-                  "id": "193",
+                  "id": "212",
                   "name": "cube--C18",
                   "position": {"x": 0.875, "y": 8.3, "z": 9.74289},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9706,7 +10695,7 @@
                   }
                 },
                 {
-                  "id": "194",
+                  "id": "213",
                   "name": "cube--C19",
                   "position": {"x": -0.875, "y": 8.3, "z": 9.74289},
                   "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -9760,7 +10749,7 @@
               ]
             },
             {
-              "id": "195",
+              "id": "214",
               "name": "cube--C1",
               "position": {"x": 0, "y": -4, "z": -3.375},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9812,7 +10801,7 @@
               }
             },
             {
-              "id": "196",
+              "id": "215",
               "name": "cube--C2",
               "position": {"x": 0, "y": -4, "z": -3.375},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9864,7 +10853,7 @@
               }
             },
             {
-              "id": "197",
+              "id": "216",
               "name": "cube--C3",
               "position": {"x": -0.5, "y": -4.64952, "z": 27.02181},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9916,7 +10905,7 @@
               }
             },
             {
-              "id": "198",
+              "id": "217",
               "name": "cube--C4",
               "position": {"x": 0, "y": 8.625, "z": 59.6},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -9968,7 +10957,7 @@
               }
             },
             {
-              "id": "199",
+              "id": "218",
               "name": "cube--C5",
               "position": {"x": -1.75, "y": 0.80048, "z": 19.47181},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10020,7 +11009,7 @@
               }
             },
             {
-              "id": "200",
+              "id": "219",
               "name": "cube--C6",
               "position": {"x": 1.75, "y": 0.80048, "z": 19.47181},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10072,7 +11061,7 @@
               }
             },
             {
-              "id": "201",
+              "id": "220",
               "name": "cube--C7",
               "position": {"x": 0, "y": 9.15, "z": 65.45},
               "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -10124,7 +11113,7 @@
               }
             },
             {
-              "id": "202",
+              "id": "221",
               "name": "cube--C8",
               "position": {"x": -0.5, "y": 7.475, "z": 60},
               "orientation": {"x": -0.04362, "y": 0, "z": 0, "w": 0.99905},
@@ -10176,7 +11165,7 @@
               }
             },
             {
-              "id": "203",
+              "id": "222",
               "name": "cube--C9",
               "position": {"x": 0, "y": -1.01421, "z": 93.65},
               "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -10228,7 +11217,7 @@
               }
             },
             {
-              "id": "204",
+              "id": "223",
               "name": "cube--C10",
               "position": {"x": 0, "y": -1.01421, "z": 111.5},
               "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -10280,7 +11269,7 @@
               }
             },
             {
-              "id": "205",
+              "id": "224",
               "name": "cube--C11",
               "position": {"x": 0, "y": -1.01421, "z": 128.55},
               "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -10332,7 +11321,7 @@
               }
             },
             {
-              "id": "206",
+              "id": "225",
               "name": "cube--C12",
               "position": {"x": 0, "y": 4.78579, "z": 107.45},
               "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -10384,7 +11373,7 @@
               }
             },
             {
-              "id": "207",
+              "id": "226",
               "name": "cube--C13",
               "position": {"x": 0, "y": -1.71421, "z": 94.075},
               "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
@@ -10436,7 +11425,7 @@
               }
             },
             {
-              "id": "208",
+              "id": "227",
               "name": "cube--C14",
               "position": {"x": -0.5, "y": 2.83579, "z": 110.25},
               "orientation": {"x": -0.04362, "y": 0, "z": 0, "w": 0.99905},
@@ -10488,7 +11477,7 @@
               }
             },
             {
-              "id": "209",
+              "id": "228",
               "name": "Body--C15",
               "position": {"x": 3.5, "y": -4.15, "z": 27},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10540,7 +11529,7 @@
               }
             },
             {
-              "id": "210",
+              "id": "229",
               "name": "cube--C16",
               "position": {"x": 0, "y": -8.14762, "z": -1.89095},
               "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -10592,7 +11581,7 @@
               }
             },
             {
-              "id": "211",
+              "id": "230",
               "name": "Body--C17",
               "position": {"x": -3.5, "y": -4.15, "z": 27},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10644,7 +11633,7 @@
               }
             },
             {
-              "id": "212",
+              "id": "231",
               "name": "Body--C18",
               "position": {"x": -3.5, "y": -4.15, "z": 27},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10696,7 +11685,7 @@
               }
             },
             {
-              "id": "213",
+              "id": "232",
               "name": "cube--C19",
               "position": {"x": 1.5, "y": 1.35, "z": 50},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10748,7 +11737,7 @@
               }
             },
             {
-              "id": "214",
+              "id": "233",
               "name": "cube--C20",
               "position": {"x": 0, "y": -4.44952, "z": 27.02181},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10800,7 +11789,7 @@
               }
             },
             {
-              "id": "215",
+              "id": "234",
               "name": "cube--C21",
               "position": {"x": 0.5, "y": -4.64952, "z": 27.02181},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -10852,7 +11841,7 @@
               }
             },
             {
-              "id": "216",
+              "id": "235",
               "name": "cube--C22",
               "position": {"x": 1, "y": -1.65, "z": 35},
               "orientation": {"x": 0, "y": -0.10887, "z": 0, "w": 0.99406},
@@ -10904,7 +11893,7 @@
               }
             },
             {
-              "id": "217",
+              "id": "236",
               "name": "cube--C23",
               "position": {"x": 0, "y": -8.14762, "z": -1.89095},
               "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -10956,7 +11945,7 @@
               }
             },
             {
-              "id": "218",
+              "id": "237",
               "name": "cube--C24",
               "position": {"x": -4, "y": -5.65103, "z": 43.91198},
               "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -11008,7 +11997,7 @@
               }
             },
             {
-              "id": "219",
+              "id": "238",
               "name": "cube--C25",
               "position": {"x": -0.5, "y": -5.65103, "z": 43.91198},
               "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -11060,7 +12049,7 @@
               }
             },
             {
-              "id": "220",
+              "id": "239",
               "name": "cube--C26",
               "position": {"x": 0, "y": -4.15, "z": -0.5},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11114,7 +12103,7 @@
           ]
         },
         {
-          "id": "221",
+          "id": "240",
           "name": "Buttstock",
           "position": {"x": 3.61066, "y": -0.85, "z": -2.40355},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11165,7 +12154,7 @@
           },
           "children": [
             {
-              "id": "222",
+              "id": "241",
               "name": "ring",
               "position": {"x": -3.61066, "y": 0.00608, "z": -3.43447},
               "orientation": {"x": 0, "y": -0.60876, "z": 0, "w": 0.79335},
@@ -11216,7 +12205,7 @@
               },
               "children": [
                 {
-                  "id": "223",
+                  "id": "242",
                   "name": "cube--C1",
                   "position": {"x": -3, "y": 0.5, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11268,7 +12257,7 @@
                   }
                 },
                 {
-                  "id": "224",
+                  "id": "243",
                   "name": "cube--C2",
                   "position": {"x": -0.4, "y": 0.5, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11320,7 +12309,7 @@
                   }
                 },
                 {
-                  "id": "225",
+                  "id": "244",
                   "name": "cube--C3",
                   "position": {"x": -1.7, "y": -3.175, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11372,7 +12361,7 @@
                   }
                 },
                 {
-                  "id": "226",
+                  "id": "245",
                   "name": "cube--C4",
                   "position": {"x": -1.7, "y": 3.175, "z": 0},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11426,7 +12415,7 @@
               ]
             },
             {
-              "id": "227",
+              "id": "246",
               "name": "bone2",
               "position": {"x": -0.61066, "y": -4.34807, "z": -0.76214},
               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11477,7 +12466,7 @@
               },
               "children": [
                 {
-                  "id": "228",
+                  "id": "247",
                   "name": "cube--C1",
                   "position": {"x": -0.5, "y": 2.275, "z": 23.4},
                   "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -11529,7 +12518,7 @@
                   }
                 },
                 {
-                  "id": "229",
+                  "id": "248",
                   "name": "cube--C2",
                   "position": {"x": -0.5, "y": -3.76462, "z": 16.67065},
                   "orientation": {"x": -0.07411, "y": 0, "z": 0, "w": 0.99725},
@@ -11581,7 +12570,7 @@
                   }
                 },
                 {
-                  "id": "230",
+                  "id": "249",
                   "name": "cube--C3",
                   "position": {"x": 0, "y": 4.82535, "z": 8.54814},
                   "orientation": {"x": 0.15212, "y": 0, "z": 0, "w": 0.98836},
@@ -11633,7 +12622,7 @@
                   }
                 },
                 {
-                  "id": "231",
+                  "id": "250",
                   "name": "cube--C4",
                   "position": {"x": -0.5, "y": -4.64259, "z": 16.02728},
                   "orientation": {"x": -0.21218, "y": 0, "z": 0, "w": 0.97723},
@@ -11685,7 +12674,7 @@
                   }
                 },
                 {
-                  "id": "232",
+                  "id": "251",
                   "name": "cube--C5",
                   "position": {"x": -0.5, "y": -4.525, "z": -9.5},
                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
@@ -11737,7 +12726,7 @@
                   }
                 },
                 {
-                  "id": "233",
+                  "id": "252",
                   "name": "cube--C6",
                   "position": {"x": -0.5, "y": -4.525, "z": -11.3},
                   "orientation": {"x": 0.03489, "y": 0, "z": 0, "w": 0.99939},
@@ -11789,7 +12778,7 @@
                   }
                 },
                 {
-                  "id": "234",
+                  "id": "253",
                   "name": "cube--C7",
                   "position": {"x": -0.5, "y": -4.525, "z": -11.5},
                   "orientation": {"x": -0.03054, "y": 0, "z": 0, "w": 0.99953},
@@ -11843,7 +12832,7 @@
               ]
             },
             {
-              "id": "235",
+              "id": "254",
               "name": "Ret_Spring--C1",
               "position": {"x": -0.61066, "y": -9.76886, "z": -39.25846},
               "orientation": {"x": 0.02015, "y": -0.00835, "z": 0.38259, "w": 0.92366},
@@ -11895,7 +12884,7 @@
               }
             },
             {
-              "id": "236",
+              "id": "255",
               "name": "cube--C2",
               "position": {"x": -3.11066, "y": 0.00608, "z": -3.43447},
               "orientation": {"x": 0.38268, "y": 0, "z": 0, "w": 0.92388},
@@ -11947,7 +12936,7 @@
               }
             },
             {
-              "id": "237",
+              "id": "256",
               "name": "cube--C3",
               "position": {"x": 1.63934, "y": -2.24336, "z": -19.97507},
               "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
@@ -11999,7 +12988,7 @@
               }
             },
             {
-              "id": "238",
+              "id": "257",
               "name": "cube--C4",
               "position": {"x": -2.76066, "y": -4.06362, "z": -24.17552},
               "orientation": {"x": -0.0654, "y": 0, "z": 0, "w": 0.99786},
@@ -12051,7 +13040,7 @@
               }
             },
             {
-              "id": "239",
+              "id": "258",
               "name": "cube--C5",
               "position": {"x": 3, "y": 0, "z": 0.25},
               "orientation": {"x": 0, "y": 0.38268, "z": 0, "w": 0.92388},
@@ -12105,7 +13094,7 @@
           ]
         },
         {
-          "id": "240",
+          "id": "259",
           "name": "cube--C1",
           "position": {"x": 0, "y": 9.95, "z": 60.5},
           "orientation": {"x": 0, "y": 0, "z": 0.38268, "w": 0.92388},
