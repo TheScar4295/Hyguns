@@ -38,6 +38,8 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Guided bullets no longer set targets on fire.
 - Pistol reloads play their reload animation again.
 - The Thompson plays its reload sound when reloading.
+- The AK-74M has a new first-person reload animation by Prokop, plus updated shoot, aim-shoot and walk animations
+  and a reworked model. These are early versions: Prokop is still refining them, and a third-person reload comes later.
 - Tin ore placement lists one weight per vein type.
 - Removed three unused Spray Can references.
 - Frag grenades deal 50 explosion damage instead of 700.
