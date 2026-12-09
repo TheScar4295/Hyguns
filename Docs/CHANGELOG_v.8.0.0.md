@@ -41,5 +41,6 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Tin ore placement lists one weight per vein type.
 - Removed three unused Spray Can references.
 - Frag grenades deal 50 explosion damage instead of 700.
+- Trench Gun pellets deal 8 damage instead of 10.
 
 [Full changelog](FULL_CHANGELOG_URL)
