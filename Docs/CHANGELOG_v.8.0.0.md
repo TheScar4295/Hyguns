@@ -42,5 +42,7 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 - Removed three unused Spray Can references.
 - Frag grenades deal 50 explosion damage instead of 700.
 - Trench Gun pellets deal 8 damage instead of 10.
+- Fixed the Assault Rifle animation set pointing at a missing folder, which stopped the GunPvP Assault Rifle from loading
+  (two SEVERE errors at every server start since 6.1.0).
 
 [Full changelog](FULL_CHANGELOG_URL)
