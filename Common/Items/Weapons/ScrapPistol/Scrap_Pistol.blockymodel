@@ -3,7 +3,7 @@
     {
       "id": "1",
       "name": "Scrap_Pistol",
-      "position": {"x": 0, "y": 16.42512, "z": -3.63477},
+      "position": {"x": 0, "y": 3.42512, "z": -8.63477},
       "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
       "shape": {
         "type": "none",
@@ -22,7 +22,7 @@
         {
           "id": "2",
           "name": "Parts",
-          "position": {"x": 0, "y": -29.37489, "z": -45.63476},
+          "position": {"x": 0, "y": -16.37489, "z": -40.63476},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
             "type": "none",
@@ -1043,7 +1043,7 @@
               "id": "24",
               "name": "Hammer2",
               "position": {"x": 0, "y": 15.44432, "z": -18.2009},
-              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "orientation": {"x": -0.27983, "y": 0, "z": 0, "w": 0.96005},
               "shape": {
                 "type": "box",
                 "offset": {"x": 0, "y": 8.5, "z": -1},
@@ -3024,7 +3024,7 @@
         {
           "id": "71",
           "name": "Cloth",
-          "position": {"x": 0, "y": -9.68842, "z": -17.68172},
+          "position": {"x": 0, "y": 3.31158, "z": -12.68172},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
             "type": "box",
@@ -3441,7 +3441,7 @@
         {
           "id": "79",
           "name": "Safety",
-          "position": {"x": 4.025, "y": -8.57441, "z": -62.05205},
+          "position": {"x": 4.025, "y": 4.42559, "z": -57.05205},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
             "type": "box",
@@ -3702,7 +3702,7 @@
         {
           "id": "84",
           "name": "Body",
-          "position": {"x": 0, "y": -29.37489, "z": -45.63476},
+          "position": {"x": 0, "y": -16.37489, "z": -40.63476},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
             "type": "box",

@@ -10,7 +10,7 @@
     "HyGuns.Guns"
   ],
   "MaxStack": 1,
-  "Scale": 1.2,
+  "Scale": 1.1,
   "IconProperties": {
     "Scale": 0.3,
     "Rotation": [
@@ -109,7 +109,7 @@
   },
   "MaxDurability": 600,
   "DurabilityLossOnHit": 1.0,
-  "PlayerAnimationsId": "AK47_Animations",
+  "PlayerAnimationsId": "AK74M_Animations",
   "Tags": {
     "Type": [
       "Weapon"
