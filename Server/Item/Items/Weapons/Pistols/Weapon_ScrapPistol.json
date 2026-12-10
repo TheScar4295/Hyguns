@@ -107,8 +107,8 @@
         {
           "Type": "Simple",
           "Effects": {
-            "WorldSoundEventId": "USPS_Equip",
-            "LocalSoundEventId": "USPS_Equip"
+            "WorldSoundEventId": "Glock18_Equip",
+            "LocalSoundEventId": "Glock18_Equip"
           }
         }
       ]

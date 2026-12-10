@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ore_Tin_Stone.name"
+    "Name": "server.items.Ore_Tin_Stone.name",
+    "Description": "server.items.Ore_Tin_Stone.description"
   },
   "Icon": "Icons/ItemsGenerated/Ore_Tin_Stone.png",
   "Categories": ["Blocks.Ores"],

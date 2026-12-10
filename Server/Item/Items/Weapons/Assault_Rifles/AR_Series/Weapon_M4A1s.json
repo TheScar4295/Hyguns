@@ -80,9 +80,10 @@
             "0": {
               "Type": "Hyguns_Reload",
               "Effects": {
-                "ItemAnimationId": "Interact",
-                "LocalSoundEventId": "M4A1s_Reload",
-                "WorldSoundEventId": "M4A1s_Reload"
+                "ItemAnimationId": "Reload",
+                "ItemPlayerAnimationsId": "M4A1s_Animations",
+                "LocalSoundEventId": "AK47_Reload",
+                "WorldSoundEventId": "AK47_Reload"
               }
             },
             "0.25": {
@@ -169,7 +170,7 @@
         ],
         "Capacity": 25,
         "Reload": {
-          "Time": 2.5,
+          "Time": 2.43,
           "Amount": 25
         }
       },

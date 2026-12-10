@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.attachments.Suppressor.name"
+    "Name": "server.items.attachments.Suppressor.name",
+    "Description": "server.items.attachments.Suppressor.description"
   },
   "Categories": [
     "HyGuns.Attachments"

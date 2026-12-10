@@ -8,12 +8,19 @@ Version `8.0.0` updates the HyGuns content pack for Hytale Update 8 (`0.8.x`) an
 
 ### Ore Generation
 
-Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. Its cave generator now loads cave types, cave nodes and block masks as assets, and each cave type adds itself to the zones' cave configurations. The Tin, Lead and Titanium ore files were converted to that format, under `Server/WorldGen/CaveTypes`, `CaveNodes` and `BlockMasks` (each in `HyGuns/Ores`). No vanilla file is overridden.
+Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. Its cave generator now loads cave types, cave nodes and block masks as assets, and each cave type adds itself to the zones' cave configurations. The Tin, Lead and Titanium ore files (ten ore-and-zone pairs, two old files each) were converted to that format, under `Server/WorldGen/CaveTypes`, `CaveNodes` and `BlockMasks` (each in `HyGuns/Ores`). No vanilla file is overridden.
 
 - Same zones as before: Tin in Zones 0 (oceans) to 3, Lead in Zones 1 to 3, Titanium in Zones 1, 3 and 4.
-- Every number is unchanged: density, vein sizes, heights and the rocks each ore may replace.
+- Every number is unchanged (density, vein sizes, heights and the rocks each ore may replace), except that the unused third Tin placement weight (0.1) is removed.
 - In Update 7 nothing seems to have loaded these files. Each zone listed its ores in its own cave list, which the pack never changed, and the 0.7.5 and 0.7.7 servers have no reader for `WorldGenOverlays`. So new worlds may show these ores for the first time.
 - Ore appears only in newly generated chunks. Chunks that already exist are not changed.
+
+### Weapon Animations and Models (by Prokop)
+
+- AK-74M: uses Prokop's animation set as he delivered it: his new first-person reload, updated shoot, aim-shoot and walk animations and a reworked model. In third person the reload plays his clip, and shoot and aim-shoot play his clips while standing still; moving shots keep the shared rifle clips. These are early versions; Prokop is still refining them.
+- AK-47: shares the AK-74M animation set (`PlayerAnimationsId` is now `AK74M_Animations`), and its aim clips were repointed to the shared AK series files. Scale 1.2 -> 1.1, and the model is touched up.
+- Scrap Pistol: new item with its own first- and third-person animation set (`Main_Handed/ScrapPistol`, `Scrap_Pistol_Animations`), an adjusted model and hold, Scale 0.6 and a generated item icon. Its reload animation runs 3 s to match the new reload clip.
+- Removed the old `Dual_Handed/AK47` and `Dual_Handed/AK74M` aim clips. The AK-47 aim references now point at the shared AK series clips, and nothing references the old ones.
 
 ## Fixed
 
@@ -31,15 +38,19 @@ Update 8 no longer reads `Server/World/Default` or `Server/WorldGenOverlays`. It
 ## Short Version
 
 - Updated the pack for Hytale Update 8 (`0.8.x`) and HyGuns Plugin `8.0.0`.
-- Moved Tin, Lead and Titanium ore generation to Update 8's WorldGen assets, with the same zones and numbers.
+- Moved Tin, Lead and Titanium ore generation to Update 8's WorldGen assets, with the same zones and numbers (except the unused third Tin placement weight, 0.1, which is removed).
 - Grenades are used up when thrown.
 - Flames no longer go through walls.
 - Trench Gun walk animations play properly.
 - Guided bullets no longer set targets on fire.
 - Pistol reloads play their reload animation again.
 - The Thompson plays its reload sound when reloading.
-- The AK-74M has a new first-person reload animation by Prokop, plus updated first-person shoot, aim-shoot and walk animations
-  and a reworked model. These are early versions: Prokop is still refining them, and a third-person reload comes later.
+- The AK-74M uses Prokop's animation set as he delivered it: a new reload, updated shoot, aim-shoot and walk animations
+  and a reworked model. In third person the reload plays his clip, and shoot and aim-shoot play his clips while standing
+  still; moving shots keep the shared rifle clips. These are early versions: Prokop is still refining them.
+- The AK-47 shares the AK-74M animations, with a smaller scale (1.2 -> 1.1) and a model touch-up by Prokop.
+- Added the Scrap Pistol with its own first- and third-person animations, adjusted model and hold, and item icon by
+  Prokop. Its reload animation runs 3 s to match his reload clip.
 - Tin ore placement lists one weight per vein type.
 - Removed three unused Spray Can references.
 - Frag grenades deal 50 explosion damage instead of 700.

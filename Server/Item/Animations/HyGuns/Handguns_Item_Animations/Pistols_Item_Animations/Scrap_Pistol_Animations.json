@@ -43,13 +43,13 @@
     },
     "CrouchWalk": {
       "FirstPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Crouch_Walk_FPS.blockyanim",
-      "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Crouch_Walk_Backward.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Crouch_Walk.blockyanim",
       "Looping": true,
       "Speed": 1
     },
     "CrouchWalkBackward": {
       "FirstPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Crouch_Walk_Backward_FPS.blockyanim",
-      "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Crouch_Walk_Backward_FPS.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Crouch_Walk_Backward.blockyanim",
       "Looping": true,
       "Speed": 1
     },
@@ -229,6 +229,7 @@
     },
     "Shoot": {
       "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Shoot_ScrapPistol.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/Items/Main_Handed/ScrapPistol/Shoot_ScrapPistol.blockyanim",
       "FirstPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Shoot_FPS_ScrapPistol.blockyanim",
       "BlendingDuration": 0.2
     },
@@ -236,7 +237,7 @@
       "Speed": 1,
       "BlendingDuration": 0.1,
       "FirstPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Reload_FPS_ScrapPistol.blockyanim",
-      "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Reload_FPS_ScrapPistol.blockyanim"
+      "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Reload_ScrapPistol_ThirdPerson.blockyanim"
     },
     "Aim": {
       "ThirdPerson": "Characters/Animations/Items/Main_Handed/HyGuns/Pistol_Aim.blockyanim",
@@ -250,7 +251,7 @@
     },
     "AimShoot": {
       "ThirdPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/Scrap_Pistol_Aim.blockyanim",
-      "ThirdPersonMoving": "Characters/Animations/Items/Main_Handed/HyGuns/Pistol_Aim_Shoot.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/Items/Main_Handed/ScrapPistol/Scrap_Pistol_Aim.blockyanim",
       "FirstPerson": "Characters/Animations/Items/Main_Handed/ScrapPistol/ScrapPistol_Aim_Shoot_FPS.blockyanim",
       "KeepPreviousFirstPersonAnimation": true,
       "Speed": 2,

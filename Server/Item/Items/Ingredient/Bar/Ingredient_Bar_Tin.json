@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ingredient_Bar_Tin.name"
+    "Name": "server.items.Ingredient_Bar_Tin.name",
+    "Description": "server.items.Ingredient_Bar_Tin.description"
   },
   "Categories": ["Items", "HyGuns.Items"],
   "Recipe": {
