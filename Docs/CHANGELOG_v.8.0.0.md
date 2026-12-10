@@ -62,7 +62,7 @@ A gun model's parts follow the third-person clip, in first person too, and an an
 
 ## Compatibility Notes
 
-- Requires Hytale Server `>=0.8.0-pre.8 <0.9.0`. This version does not run on `0.7.x`; keep `7.1.0` for Update 7 servers.
+- Requires Hytale Server `>=0.8.0 <0.9.0`. This version does not run on `0.7.x`; keep `7.1.0` for Update 7 servers.
 - Requires HyGuns Plugin `>=8.0.0`.
 - HyGuns Plugin also requires the separate WeaponCustomHUD plugin (`>=1.3.0`).
 - HyGuns Plugin embeds EnsCore 1.3.0 and requires a separate installation of WeaponCustomHUD 1.3.0 or later.
