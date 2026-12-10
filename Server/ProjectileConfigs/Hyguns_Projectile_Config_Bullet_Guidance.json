@@ -1,4 +1,5 @@
 {
+  "$Comment": "Guided bullets do not burn; incendiary ammo applies its own Lava_Burn.",
   "Model": "Bullet_Blunderbuss_Trails",
   "Parent": "Projectile_Config_Arrow_Base",
   "SpawnOffset": {
@@ -27,22 +28,6 @@
         {
           "Type": "DamageEntity",
           "Entity": "Target",
-          "Next": {
-            "Type": "EffectCondition",
-            "Entity": "Target",
-            "EntityEffectIds": [""],
-            "Match": "None",
-            "Next": {
-              "Type": "ClearEntityEffect",
-              "Entity": "Target",
-              "EntityEffectId": "Lava_Burn",
-              "Next": {
-                "Type": "ApplyEffect",
-                "Entity": "Target",
-                "EffectId": "Lava_Burn"
-              }
-            }
-          },
           "DamageCalculator": {
             "Type": "Absolute",
             "BaseDamage": {

@@ -1,0 +1,23 @@
+{
+  "$Comment": "HyGuns tin ore in Zone 0 (oceans), moved from the Update 7 file Server/World/Default/Ores/Zone0/TinPlacement.json to Update 8's WorldGen format. Every number is unchanged.",
+  "Name": "Tin",
+  "SeedName": "Tin",
+  "Entry": "Zone0_TinPlacement",
+  "EntryPoints": {
+    "Seed": "Caves-Ore-Tin",
+    "Scale": 0.4,
+    "Density": [0, 1],
+    "Jitter": 0.5
+  },
+  "Pitch": 0,
+  "HeightRadiusFactor": {
+    "Type": "Basic",
+    "Positions": [0, 255],
+    "Values": [1, 1]
+  },
+  "BlockMask": "Zone0_TinMask",
+  "FixedEntryHeight": 0,
+  "CaveConfigs": [
+    { "CaveConfig": "Oceans" }
+  ]
+}

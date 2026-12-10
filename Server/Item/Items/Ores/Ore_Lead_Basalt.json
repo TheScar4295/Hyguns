@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ore_Lead_Basalt.name"
+    "Name": "server.items.Ore_Lead_Basalt.name",
+    "Description": "server.items.Ore_Lead_Basalt.description"
   },
   "Icon": "Icons/ItemsGenerated/Ore_Lead_Basalt.png",
   "Categories": ["Blocks.Ores"],

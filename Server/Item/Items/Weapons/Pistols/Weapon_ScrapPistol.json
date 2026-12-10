@@ -1,0 +1,215 @@
+{
+  "Icon": "Icons/ItemsGenerated/Weapon_ScrapPistol.png",
+  "Model": "Items/Weapons/ScrapPistol/Scrap_Pistol.blockymodel",
+  "Texture": "Items/Weapons/ScrapPistol/Scrap_Pistol.png",
+  "TranslationProperties": {
+    "Name": "server.items.ScrapPistol.name",
+    "Description": "server.items.ScrapPistol.description"
+  },
+  "Categories": [
+    "HyGuns.Guns"
+  ],
+  "MaxStack": 1,
+  "Scale": 0.6,
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      335,
+      38,
+      355
+    ],
+    "Translation": [
+      -3,
+      -25
+    ]
+  },
+  "Quality": "Uncommon",
+  "Utility": {
+    "Compatible": true
+  },
+  "Interactions": {
+    "Primary": "Root_Hyguns_ScrapPistol_Shoot",
+    "Secondary": "Root_Hyguns_ScrapPistol_Pistol_Aim",
+    "Ability1": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CheckZoom",
+          "Zoomed": true,
+          "True": {
+            "Type": "Scope_Zoom_Out",
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_Out",
+              "LocalSoundEventId": "Scope_Zoom_Out"
+            }
+          },
+          "False": {
+            "Type": "Simple"
+          }
+        }
+      ]
+    },
+    "Ability2": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Hyguns_CheckZoom",
+          "Zoomed": true,
+          "True": {
+            "Type": "Scope_Zoom_In",
+            "Effects": {
+              "WorldSoundEventId": "Scope_Zoom_In",
+              "LocalSoundEventId": "Scope_Zoom_In"
+            }
+          },
+          "False": {
+            "Type": "Hyguns_OpenAttachments",
+            "Effects": {
+              "ItemPlayerAnimationsId": "Default",
+              "ItemAnimationId": "Interact"
+            }
+          }
+        }
+      ]
+    },
+    "Ability3": {
+      "RequireNewClick": true,
+      "Interactions": [
+        {
+          "Type": "Charging",
+          "DisplayProgress": false,
+          "AllowIndefiniteHold": false,
+          "Next": {
+            "0": {
+              "Type": "Hyguns_Reload",
+              "RunTime": 3,
+              "Effects": {
+                "ItemAnimationId": "Reload",
+                "$Comment": "Reload uses the pistol animation set.",
+                "ItemPlayerAnimationsId": "Scrap_Pistol_Animations",
+                "ClearAnimationOnFinish": false,
+                "LocalSoundEventId": "Glock18_Reload",
+                "WorldSoundEventId": "Glock18_Reload"
+              }
+            },
+            "0.25": {
+              "Type": "OpenCustomUI",
+              "Page": {
+                "Id": "AmmoSelection"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "SwapTo": {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Effects": {
+            "WorldSoundEventId": "Glock18_Equip",
+            "LocalSoundEventId": "Glock18_Equip"
+          }
+        }
+      ]
+    }
+  },
+  "MaxDurability": 400,
+  "DurabilityLossOnHit": 1,
+  "PlayerAnimationsId": "Scrap_Pistol_Animations",
+  "Tags": {
+    "Type": [
+      "Weapon"
+    ],
+    "Family": [
+      "Pistol"
+    ]
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "Quantity": 3,
+        "ItemId": "Ingredient_Bar_Iron"
+      },
+      {
+        "Quantity": 2,
+        "ItemId": "Ingredient_Bar_Copper"
+      },
+      {
+        "Quantity": 1,
+        "ItemId": "Ingredient_Powder_Boom"
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Weapon_ScrapPistol",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Bench_Gunsmith",
+        "Categories": [
+          "Pistols"
+        ],
+        "RequiredTierLevel": 0
+      }
+    ]
+  },
+  "WeaponCustomHUD": {
+    "Enabled": true,
+    "Preset": "HyGunsWeapon"
+  },
+  "HyGuns": {
+    "WeaponSettings": {
+      "WeaponIcon": "Weapons/USPS.png",
+      "Ammo": {
+        "Family": "Bullet",
+        "WeaponClass": [
+          "Pistol"
+        ],
+        "Capacity": 5,
+        "Reload": {
+          "Time": 3,
+          "Amount": 5
+        }
+      },
+      "Projectiles": {
+        "ConfigId": "Hyguns_Projectile_Config_Bullet",
+        "Spread": 0.005,
+        "Count": 1,
+        "Damage": 8
+      },
+      "AttachmentsDefinition": {
+        "WeaponSchema": {
+          "Image": "AttachmentsUI/WeaponSchema/USPS.png",
+          "Size": [
+            780,
+            400
+          ],
+          "AnimationDuration": 0.5,
+          "AnimationTiming": "EaseInOut"
+        },
+        "Slots": {
+          "Magazine": {
+            "Count": 1,
+            "StartPosition": [
+              550,
+              225
+            ],
+            "SlotPoint": "Right",
+            "Position": [
+              420,
+              260
+            ]
+          },
+          "*": {
+            "Count": 2
+          }
+        }
+      }
+    }
+  },
+  "UsePlayerAnimations": true
+}

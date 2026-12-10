@@ -2,7 +2,8 @@
   "Model": "Items/Utility/Weapon_Repair_Kit.blockymodel",
   "Texture": "Items/Utility/Weapon_Repair_Kit.png",
   "TranslationProperties": {
-    "Name": "Weapon repair kit"
+    "Name": "Weapon repair kit",
+    "Description": "server.items.Weapon_Repair_Kit.description"
   },
   "Categories": ["HyGuns.Tools"],
   "MaxStack": 20,

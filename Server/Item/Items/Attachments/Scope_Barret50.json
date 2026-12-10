@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.attachments.Scope.Barret50.name"
+    "Name": "server.items.attachments.Scope.Barret50.name",
+    "Description": "server.items.attachments.Scope.Barret50.description"
   },
   "Categories": [
     "HyGuns.Attachments"

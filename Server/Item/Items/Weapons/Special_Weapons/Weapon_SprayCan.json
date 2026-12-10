@@ -28,6 +28,7 @@
   },
   "InteractionVars": {
     "Flamethrower_Damage": {
+      "$Comment": "The Spray Can only uses the damage variable.",
       "Interactions": [
         {
           "Parent": "Hyguns_Weapon_Stick_Fire_Secondary_Damage",
@@ -58,21 +59,6 @@
             "Entity": "Target"
           }
         }
-      ]
-    },
-    "Flamethrower_CheckInteraction": {
-      "Interactions": [
-        "Hyguns_Flamethrower_Torch_Check"
-      ]
-    },
-    "Flamethrower_DurabilityCostInteraction": {
-      "Interactions": [
-        "Hyguns_Flamethrower_SprayCan_DurabilityCost"
-      ]
-    },
-    "Flamethrower_UseAmmoInteraction": {
-      "Interactions": [
-        "Hyguns_Flamethrower_SprayCan_UseAmmo"
       ]
     }
   },

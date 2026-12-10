@@ -348,7 +348,7 @@
         "ConfigId": "Hyguns_Projectile_Config_Bullet",
         "Spread": 0.08,
         "Count": 9,
-        "Damage": 10
+        "Damage": 8
       },
       "AttachmentsDefinition": {
         "WeaponSchema": {

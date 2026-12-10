@@ -19,6 +19,12 @@
       "KeepPreviousFirstPersonAnimation": true,
       "Speed": 2,
       "BlendingDuration": 0
+    },
+    "Reload": {
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Reload_AK_FPS.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Reload_AK_ThirdPerson.blockyanim",
+      "BlendingDuration": 0.1,
+      "Speed": 1.5
     }
   }
 }

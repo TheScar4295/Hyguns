@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ore_Titanium_Volcanic.name"
+    "Name": "server.items.Ore_Titanium_Volcanic.name",
+    "Description": "server.items.Ore_Titanium_Volcanic.description"
   },
   "Icon": "Icons/ItemsGenerated/Ore_Titanium_Volcanic.png",
   "Categories": ["Blocks.Ores"],

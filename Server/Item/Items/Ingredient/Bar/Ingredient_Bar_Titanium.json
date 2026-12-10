@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ingredient_Bar_Titanium.name"
+    "Name": "server.items.Ingredient_Bar_Titanium.name",
+    "Description": "server.items.Ingredient_Bar_Titanium.description"
   },
   "Categories": ["Items", "HyGuns.Items"],
   "Recipe": {

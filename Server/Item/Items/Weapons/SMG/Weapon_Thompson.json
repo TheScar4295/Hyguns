@@ -81,8 +81,9 @@
               "Type": "Hyguns_Reload",
               "Effects": {
                 "ItemAnimationId": "Interact",
-                "LocalSoundEventId": "SFX_Blunderbuss_No_Ammo",
-                "WorldSoundEventId": "SFX_Bow_No_Ammo"
+                "$Comment": "Reload plays the Thompson reload sound.",
+                "LocalSoundEventId": "Thompson_Reload",
+                "WorldSoundEventId": "Thompson_Reload"
               }
             },
             "0.25": {

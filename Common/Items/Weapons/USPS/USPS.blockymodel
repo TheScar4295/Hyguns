@@ -906,7 +906,7 @@
         },
         {
           "id": "19",
-          "name": "slide",
+          "name": "Slide",
           "position": {"x": 0, "y": -11, "z": 15},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
@@ -4240,7 +4240,7 @@
         },
         {
           "id": "83",
-          "name": "mag",
+          "name": "Magazine",
           "position": {"x": 0, "y": -19, "z": 15},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {

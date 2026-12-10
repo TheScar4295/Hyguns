@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.attachments.DamageBooster_Tier_I.name"
+    "Name": "server.items.attachments.DamageBooster_Tier_I.name",
+    "Description": "server.items.attachments.DamageBooster_Tier_I.description"
   },
   "Categories": [
     "HyGuns.Attachments"

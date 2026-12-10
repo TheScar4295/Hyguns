@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.attachments.Scope.AWP.name"
+    "Name": "server.items.attachments.Scope.AWP.name",
+    "Description": "server.items.attachments.Scope.AWP.description"
   },
   "Categories": [
     "HyGuns.Attachments"

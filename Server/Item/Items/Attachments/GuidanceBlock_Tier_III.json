@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.attachments.GuidanceBlock_Tier_III.name"
+    "Name": "server.items.attachments.GuidanceBlock_Tier_III.name",
+    "Description": "server.items.attachments.GuidanceBlock_Tier_III.description"
   },
   "Categories": [
     "HyGuns.Attachments"

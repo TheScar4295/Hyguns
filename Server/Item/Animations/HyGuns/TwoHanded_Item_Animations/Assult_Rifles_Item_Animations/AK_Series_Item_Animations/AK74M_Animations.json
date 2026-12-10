@@ -230,9 +230,15 @@
       "Speed": 1,
       "BlendingDuration": 0.1
     },
+    "Reload": {
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Reload_AK_FPS.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Reload_AK_ThirdPerson.blockyanim",
+      "BlendingDuration": 0.1,
+      "Speed": 1.5
+    },
     "Shoot": {
-      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Rifle/Attacks/Shoot/Shoot.blockyanim",
-      "ThirdPersonMoving": "Characters/Animations/Items/Dual_Handed/Rifle/Attacks/Shoot/Shoot_Moving.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Shoot_AK_ThirdPerson.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Shoot_AK_ThirdPerson.blockyanim",
       "FirstPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/Shoot_AK_FPS.blockyanim",
       "Speed": 1,
       "BlendingDuration": 0,
@@ -274,12 +280,13 @@
       "Looping": true
     },
     "AimShoot": {
-      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/HyGuns/Rifle_Aim_Shoot.blockyanim",
-      "ThirdPersonMoving": "Characters/Animations/Items/Dual_Handed/HyGuns/Rifle_Aim_Shoot.blockyanim",
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/AimShoot_AK_ThirdPerson.blockyanim",
+      "ThirdPersonMoving": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/AimShoot_AK_ThirdPerson.blockyanim",
       "ThirdPersonFace": "Characters/Animations/Expressions/Angry.blockyanim",
       "FirstPerson": "Characters/Animations/Items/Dual_Handed/Assault_Rifle_Animations/AK_Series_Rifles_Animations/AK_Rifle_Aim_Shoot_FPS.blockyanim",
       "KeepPreviousFirstPersonAnimation": true,
-      "BlendingDuration": 0.1
+      "BlendingDuration": 0.1,
+      "Speed": 1
     }
   },
   "Camera": {

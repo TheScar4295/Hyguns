@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ore_Lead_Stone.name"
+    "Name": "server.items.Ore_Lead_Stone.name",
+    "Description": "server.items.Ore_Lead_Stone.description"
   },
   "Icon": "Icons/ItemsGenerated/Ore_Lead_Stone.png",
   "Categories": ["Blocks.Ores"],

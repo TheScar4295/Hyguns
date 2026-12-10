@@ -1710,7 +1710,7 @@
         },
         {
           "id": "35",
-          "name": "muzzle_brake",
+          "name": "MuzzleBrake",
           "position": {"x": -0.01672, "y": 7.5, "z": 101.66627},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {
@@ -3975,7 +3975,7 @@
         },
         {
           "id": "82",
-          "name": "barrel",
+          "name": "Barrel",
           "position": {"x": 0, "y": 7.5, "z": 75.477},
           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
           "shape": {

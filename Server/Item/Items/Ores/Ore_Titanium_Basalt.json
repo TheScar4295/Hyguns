@@ -1,6 +1,7 @@
 {
   "TranslationProperties": {
-    "Name": "server.items.Ore_Titanium_Basalt.name"
+    "Name": "server.items.Ore_Titanium_Basalt.name",
+    "Description": "server.items.Ore_Titanium_Basalt.description"
   },
   "Icon": "Icons/ItemsGenerated/Ore_Titanium_Basalt.png",
   "Categories": ["Blocks.Ores"],

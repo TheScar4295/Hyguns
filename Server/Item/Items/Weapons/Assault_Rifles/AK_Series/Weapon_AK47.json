@@ -10,7 +10,7 @@
     "HyGuns.Guns"
   ],
   "MaxStack": 1,
-  "Scale": 1.2,
+  "Scale": 1.1,
   "IconProperties": {
     "Scale": 0.3,
     "Rotation": [
@@ -80,7 +80,8 @@
             "0": {
               "Type": "Hyguns_Reload",
               "Effects": {
-                "ItemAnimationId": "Interact",
+                "ItemAnimationId": "Reload",
+                "ItemPlayerAnimationsId": "AK74M_Animations",
                 "LocalSoundEventId": "AK47_Reload",
                 "WorldSoundEventId": "AK47_Reload"
               }
@@ -109,7 +110,7 @@
   },
   "MaxDurability": 600,
   "DurabilityLossOnHit": 1.0,
-  "PlayerAnimationsId": "AK47_Animations",
+  "PlayerAnimationsId": "AK74M_Animations",
   "Tags": {
     "Type": [
       "Weapon"

@@ -1,0 +1,23 @@
+{
+  "$Comment": "Length = Column Height. Repeat = Count per Column.",
+  "Type": "EMPTY_LINE",
+  "Children": [
+    {
+      "SeedIndex": 0,
+      "Node": [
+        {
+          "Type": "PIPE",
+          "Children": [],
+          "Length": [1, 1],
+          "Radius": [1, 2],
+          "Filling": "Ore_Titanium_Basalt"
+        }
+      ],
+      "Weights": [100],
+      "PitchSet": [0, 180],
+      "YawSet": [0, 360],
+      "Chance": 1
+    }
+  ],
+  "Length": [0, 0]
+}
