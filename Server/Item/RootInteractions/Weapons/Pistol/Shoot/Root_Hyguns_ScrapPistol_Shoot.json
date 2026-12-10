@@ -26,8 +26,8 @@
           "Failed": "Gun_Shoot_Fail",
           "Next": {
             "Type": "Hyguns_PlayWeaponFireSound",
-            "WorldSoundEventId": "World_USPS_Fire",
-            "LocalSoundEventId": "Local_USPS_Fire"
+            "WorldSoundEventId": "Glock18_Fire",
+            "LocalSoundEventId": "Glock18_Fire"
           },
           "Effects": {
             "ItemAnimationId": "AimShoot",
@@ -64,8 +64,8 @@
           "Failed": "Gun_Shoot_Fail",
           "Next": {
             "Type": "Hyguns_PlayWeaponFireSound",
-            "WorldSoundEventId": "World_USPS_Fire",
-            "LocalSoundEventId": "Local_USPS_Fire"
+            "WorldSoundEventId": "Glock18_Fire",
+            "LocalSoundEventId": "Glock18_Fire"
           },
           "Effects": {
             "ItemAnimationId": "Shoot",
